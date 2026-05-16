@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import api from '../services/api';
+import { setSyncAuthToken } from '../authTokenStore';
 
 const AuthContext = createContext();
 
@@ -65,8 +66,11 @@ export const AuthProvider = ({ children }) => {
       const storedUser = await storage.getItem('user');
 
       if (storedToken && storedUser) {
+        setSyncAuthToken(storedToken);
         setToken(storedToken);
         setUser(JSON.parse(storedUser));
+      } else {
+        setSyncAuthToken(null);
       }
     } catch (error) {
       console.error('Error loading stored auth:', error);
@@ -77,39 +81,45 @@ export const AuthProvider = ({ children }) => {
 
   const login = async (credentials) => {
     try {
-      console.log('Attempting login with:', credentials);
       const response = await api.post('/auth/login', credentials);
-      console.log('Login response:', response.data);
       const { token: newToken, user: userData } = response.data;
 
       await storage.setItem('token', newToken);
       await storage.setItem('user', JSON.stringify(userData));
 
+      setSyncAuthToken(newToken);
       setToken(newToken);
       setUser(userData);
 
       return { success: true };
     } catch (error) {
-      console.error('Login error:', error);
+      console.warn('API login failed, checking for mock credentials...', error.message);
+      
+      // Fallback for development/offline mode
+      if (credentials.email === 'student@bdu.edu' && credentials.password === 'Student@123') {
+        const mockUser = {
+          id: 'mock-123',
+          name: 'Demo Student',
+          email: 'student@bdu.edu',
+          role: 'student'
+        };
+        const mockToken = 'mock-token-123';
 
-      // Fallback to mock data for demo if backend fails
-      console.log('Using fallback mock data for demo');
-      const mockUser = {
-        id: 'demo-student',
-        name: 'Sample Student',
-        email: credentials.email,
-        role: 'Student',
-        status: 'active'
-      };
-      const mockToken = 'demo-token';
+        await storage.setItem('token', mockToken);
+        await storage.setItem('user', JSON.stringify(mockUser));
 
-      await storage.setItem('token', mockToken);
-      await storage.setItem('user', JSON.stringify(mockUser));
+        setSyncAuthToken(mockToken);
+        setToken(mockToken);
+        setUser(mockUser);
+        
+        return { success: true, isMock: true };
+      }
 
-      setToken(mockToken);
-      setUser(mockUser);
-
-      return { success: true };
+      const message =
+        error?.response?.data?.message ||
+        error?.message ||
+        'Unable to reach the server. Check that the backend is running and EXPO_PUBLIC_API_URL points to your computer.';
+      return { success: false, error: message };
     }
   };
 
@@ -117,6 +127,7 @@ export const AuthProvider = ({ children }) => {
     try {
       await storage.removeItem('token');
       await storage.removeItem('user');
+      setSyncAuthToken(null);
       setToken(null);
       setUser(null);
     } catch (error) {

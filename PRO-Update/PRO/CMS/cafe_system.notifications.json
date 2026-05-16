@@ -1,0 +1,133 @@
+[{
+  "_id": {
+    "$oid": "69ce59b603a94867e19eac27"
+  },
+  "message": "Lunch time is 12:00–12:45. Please come early to reduce queue time.",
+  "type": "info",
+  "audience": "cafe",
+  "source": "staff",
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T11:57:42.493Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T11:57:42.493Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce5a1a612ae9e9d7f91791"
+  },
+  "message": "test",
+  "type": "info",
+  "audience": "cafe",
+  "source": "staff",
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T11:59:22.348Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T11:59:22.348Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ea4da6e8b71f541a1f6d4a"
+  },
+  "message": "Lunch time is 12:00–12:45. Please come early to reduce queue time.",
+  "type": "info",
+  "audience": "cafe",
+  "source": "staff",
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T16:49:42.653Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-23T16:49:42.653Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ea4db8e8b71f541a1f6d50"
+  },
+  "message": "Important update: Please follow staff instructions at the serving area.",
+  "type": "warning",
+  "audience": "cafe",
+  "source": "staff",
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T16:50:00.439Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-23T16:50:00.439Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eadc4baaf8f70150a8752b"
+  },
+  "message": "today",
+  "type": "error",
+  "audience": "cafe",
+  "source": "staff",
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T02:58:19.184Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T02:58:19.184Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec260126da63c417092bfe"
+  },
+  "message": "hey students",
+  "type": "info",
+  "audience": "cafe",
+  "source": "staff",
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T02:25:05.558Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T02:25:05.558Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec3d5a18a59ce5bff707e5"
+  },
+  "message": "hey everyone",
+  "type": "info",
+  "audience": "cafe",
+  "source": "staff",
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T04:04:42.967Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T04:04:42.967Z"
+  },
+  "__v": 0
+}]

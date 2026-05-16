@@ -25,6 +25,8 @@ export const AdminAnalytics = () => {
     { day: "Wed", breakfast: 230, lunch: 360, dinner: 210 },
     { day: "Thu", breakfast: 260, lunch: 330, dinner: 190 },
     { day: "Fri", breakfast: 250, lunch: 380, dinner: 220 },
+    { day: "Sat", breakfast: 180, lunch: 260, dinner: 150 },
+    { day: "Sun", breakfast: 160, lunch: 240, dinner: 130 },
   ];
 
   return (

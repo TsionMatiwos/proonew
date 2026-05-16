@@ -6,9 +6,9 @@ import {
   StyleSheet,
   TouchableOpacity,
   RefreshControl,
-  Alert,
+  ActivityIndicator,
 } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import { Feather as Icon, MaterialIcons } from '@expo/vector-icons';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
@@ -18,7 +18,7 @@ import api from '../services/api';
 export const StudentDashboard = ({ navigation }) => {
   const { user } = useAuth();
   const { t, L } = useLanguage();
-  const { colors } = useTheme();
+  const { colors, isDark } = useTheme();
   const [notifications, setNotifications] = useState([]);
   const [mealStatus, setMealStatus] = useState({
     breakfast: false,
@@ -33,13 +33,9 @@ export const StudentDashboard = ({ navigation }) => {
 
   const loadDashboardData = async () => {
     try {
-      // Load notifications
       const notifRes = await api.get('/student/notifications');
-      if (notifRes.data) {
-        setNotifications(notifRes.data.slice(0, 5));
-      }
-
-      // Load meal status
+      if (notifRes.data) setNotifications(notifRes.data.slice(0, 5));
+      
       const today = new Date().toISOString().split('T')[0];
       const mealRes = await api.get(`/student/meal-status?date=${today}`);
       if (mealRes.data) {
@@ -50,19 +46,7 @@ export const StudentDashboard = ({ navigation }) => {
         });
       }
     } catch (error) {
-      // Fallback data
-      setNotifications([
-        {
-          message: L("Your cafe access is active for this semester.", "በዚህ ሴሜስተር ወደ ካፌ መግባትዎ ንቁ ነው።"),
-          type: "info",
-          date: new Date()
-        },
-        {
-          message: L("Peak lunch time is 12:00–12:45. Come slightly earlier to reduce queue time.", "የምሳ ብዙ ተማሪዎች የሚመጡበት ሰዓት 12:00–12:45 ነው፤ ተራን ለመቀነስ በቀድሞ መመጣት ይመከራል።"),
-          type: "info",
-          date: new Date()
-        },
-      ]);
+      setNotifications([]);
     }
   };
 
@@ -72,107 +56,55 @@ export const StudentDashboard = ({ navigation }) => {
     setRefreshing(false);
   };
 
-  const getTodayStatus = () => {
+  const getTodayStatusText = () => {
     const meals = [];
     if (mealStatus.breakfast) meals.push(L("Breakfast", "ቁርስ"));
     if (mealStatus.lunch) meals.push(L("Lunch", "ምሳ"));
     if (mealStatus.dinner) meals.push(L("Dinner", "እራት"));
-    return meals.length > 0
-      ? `${meals.join(", ")} ${L("received", "ተቀብለዋል")}`
-      : L("None received", "ምንም አልተቀበለም");
+    return meals.length > 0 ? meals.join(", ") : L("None received", "ምንም አልተቀበለም");
   };
+
+  const StatCard = ({ label, value, trend, trendColor }) => (
+    <View style={styles.statCard}>
+      <Text style={styles.statLabel}>{label}</Text>
+      <View style={styles.statValueRow}>
+        <Text style={styles.statValue}>{value}</Text>
+        {trend && (
+          <View style={[styles.trendBadge, { backgroundColor: trendColor || '#ECFDF5' }]}>
+            <Text style={[styles.trendText, { color: trendColor === '#F1F5F9' ? '#64748B' : '#059669' }]}>{trend}</Text>
+          </View>
+        )}
+      </View>
+    </View>
+  );
 
   const styles = StyleSheet.create({
     container: {
       flex: 1,
-      backgroundColor: '#F1F5F9',
-    },
-    scrollView: {
-      flex: 1,
+      backgroundColor: colors.background,
     },
     content: {
       padding: 16,
+      paddingBottom: 40,
     },
-    profileCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
+    // Summary Stats - Match Frontend
+    statCard: {
+      backgroundColor: colors.card,
       borderRadius: 16,
       padding: 20,
-      marginBottom: 16,
+      marginBottom: 12,
       borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
-      shadowColor: '#000',
-      shadowOffset: { width: 0, height: 2 },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
-      flexDirection: 'row',
-      alignItems: 'center',
-    },
-    profileIcon: {
-      width: 60,
-      height: 60,
-      borderRadius: 30,
-      backgroundColor: '#3B82F6',
-      justifyContent: 'center',
-      alignItems: 'center',
-      marginRight: 16,
-    },
-    profileIconText: {
-      fontSize: 24,
-      fontWeight: 'bold',
-      color: '#FFFFFF',
-    },
-    profileInfo: {
-      flex: 1,
-    },
-    profileName: {
-      fontSize: 18,
-      fontWeight: 'bold',
-      color: '#0F172A',
-      marginBottom: 4,
-    },
-    profileEmail: {
-      fontSize: 12,
-      color: '#64748B',
-      marginBottom: 4,
-    },
-    profileRole: {
-      fontSize: 11,
-      color: '#3B82F6',
-      fontWeight: '600',
-      backgroundColor: 'rgba(59, 130, 246, 0.1)',
-      paddingHorizontal: 8,
-      paddingVertical: 2,
-      borderRadius: 4,
-      alignSelf: 'flex-start',
-    },
-    statsContainer: {
-      marginBottom: 16,
-    },
-    statCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
-      borderRadius: 16,
-      padding: 16,
-      marginBottom: 16,
-      borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
-      borderLeftWidth: 4,
-      borderLeftColor: '#3B82F6',
-      shadowColor: '#000',
-      shadowOffset: { width: 0, height: 2 },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
+      borderColor: colors.border,
     },
     statLabel: {
-      fontSize: 12,
-      fontWeight: '600',
-      color: '#64748B',
+      fontSize: 10,
+      fontWeight: 'bold',
+      color: colors.textSecondary,
       textTransform: 'uppercase',
-      letterSpacing: 0.5,
+      letterSpacing: 1.2,
       marginBottom: 8,
     },
-    statValueContainer: {
+    statValueRow: {
       flexDirection: 'row',
       justifyContent: 'space-between',
       alignItems: 'flex-end',
@@ -180,306 +112,221 @@ export const StudentDashboard = ({ navigation }) => {
     statValue: {
       fontSize: 24,
       fontWeight: 'bold',
-      color: '#0F172A',
+      color: colors.text,
       flex: 1,
     },
-    statTrend: {
-      fontSize: 10,
-      fontWeight: '600',
-      backgroundColor: 'rgba(16, 185, 129, 0.1)',
-      color: '#059669',
-      paddingHorizontal: 8,
+    trendBadge: {
+      paddingHorizontal: 10,
       paddingVertical: 4,
-      borderRadius: 9999,
+      borderRadius: 999,
     },
-    menuCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
+    trendText: {
+      fontSize: 10,
+      fontWeight: 'bold',
+    },
+    // Panels - Match Frontend Glass Effect
+    panel: {
+      backgroundColor: colors.card,
       borderRadius: 16,
       padding: 16,
       marginBottom: 16,
       borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
-      shadowColor: '#000',
-      shadowOffset: { width: 0, height: 2 },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
+      borderColor: colors.border,
     },
-    menuTitle: {
+    sectionTitle: {
       fontSize: 14,
-      fontWeight: '600',
-      color: '#0F172A',
-      marginBottom: 8,
-    },
-    menuItem: {
-      fontSize: 12,
-      color: '#334155',
-      marginBottom: 4,
-    },
-    menuNote: {
-      fontSize: 11,
-      marginTop: 8,
-      color: '#64748B',
-    },
-    menuNoteHighlight: {
-      fontWeight: '600',
-      color: '#334155',
-    },
-    notificationsCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
-      borderRadius: 16,
-      padding: 16,
+      fontWeight: 'bold',
+      color: colors.text,
       marginBottom: 16,
-      borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
-      shadowColor: '#000',
-      shadowOffset: { width: 0, height: 2 },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
     },
-    notificationsHeader: {
+    // Biometric Grid - Match Frontend exactly
+    biometricGrid: {
       flexDirection: 'row',
-      justifyContent: 'space-between',
+      gap: 12,
+    },
+    biometricButton: {
+      flex: 1,
+      paddingVertical: 16,
+      borderRadius: 12,
       alignItems: 'center',
-      marginBottom: 8,
+      justifyContent: 'center',
     },
-    notificationsTitle: {
+    faceBtn: {
+      backgroundColor: isDark ? 'rgba(59, 130, 246, 0.2)' : '#EFF6FF',
+    },
+    fingerBtn: {
+      backgroundColor: isDark ? 'rgba(16, 185, 129, 0.2)' : '#ECFDF5',
+    },
+    biometricIcon: {
+      fontSize: 24,
+      marginBottom: 6,
+    },
+    biometricButtonText: {
+      fontSize: 12,
+      fontWeight: 'bold',
+    },
+    biometricDesc: {
+      fontSize: 10,
+      color: colors.textSecondary,
+      marginTop: 12,
+    },
+    // Status List
+    statusItem: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+      marginBottom: 12,
+    },
+    statusInfo: {
+      flexDirection: 'row',
+      alignItems: 'center',
+    },
+    statusDot: {
+      marginRight: 8,
       fontSize: 14,
-      fontWeight: '600',
-      color: '#0F172A',
     },
-    viewMealStatusButton: {
+    statusText: {
+      fontSize: 12,
+      color: colors.text,
+    },
+    regBtn: {
+      backgroundColor: isDark ? 'rgba(16, 185, 129, 0.2)' : '#D1FAE5',
       paddingHorizontal: 8,
       paddingVertical: 4,
       borderRadius: 6,
-      backgroundColor: 'rgba(59, 130, 246, 0.1)',
     },
-    viewMealStatusButtonText: {
+    regBtnText: {
       fontSize: 10,
-      fontWeight: '600',
-      color: '#1D4ED8',
+      fontWeight: 'bold',
+      color: '#059669',
     },
-    notificationItem: {
-      flexDirection: 'row',
-      marginBottom: 8,
-    },
-    notificationBullet: {
-      color: '#64748B',
-      marginRight: 8,
-      fontSize: 12,
-    },
-    notificationText: {
-      flex: 1,
-      fontSize: 12,
-      color: '#334155',
-      lineHeight: 18,
-    },
-    warningText: {
-      color: '#CA8A04',
-    },
-    mealStatusCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
-      borderRadius: 16,
-      padding: 16,
-      borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
-      shadowColor: '#000',
-      shadowOffset: { width: 0, height: 2 },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
-    },
-    mealStatusTitle: {
-      fontSize: 14,
-      fontWeight: '600',
-      color: '#0F172A',
-      marginBottom: 8,
-    },
-    mealStatusRow: {
+    // Meal Row
+    mealRow: {
       flexDirection: 'row',
       justifyContent: 'space-between',
       alignItems: 'center',
-      marginBottom: 8,
+      marginBottom: 12,
     },
-    mealStatusLabel: {
+    mealLabel: {
       fontSize: 12,
-      color: '#334155',
+      color: colors.text,
     },
-    mealStatusBadge: {
-      paddingHorizontal: 8,
+    mealBadge: {
+      paddingHorizontal: 10,
       paddingVertical: 4,
-      borderRadius: 9999,
-      fontSize: 10,
-      fontWeight: '600',
+      borderRadius: 999,
     },
     receivedBadge: {
-      backgroundColor: 'rgba(16, 185, 129, 0.1)',
-      color: '#059669',
+      backgroundColor: isDark ? 'rgba(16, 185, 129, 0.2)' : '#ECFDF5',
     },
     notReceivedBadge: {
-      backgroundColor: 'rgba(148, 163, 184, 0.1)',
+      backgroundColor: isDark ? 'rgba(148, 163, 184, 0.1)' : '#F1F5F9',
+    },
+    receivedText: {
+      fontSize: 10,
+      fontWeight: 'bold',
+      color: '#059669',
+    },
+    notReceivedText: {
+      fontSize: 10,
+      fontWeight: 'bold',
       color: '#64748B',
     },
-    viewDetailsButton: {
+    // Full Details Button - Match "btn-primary"
+    primaryBtn: {
       backgroundColor: '#3B82F6',
       borderRadius: 8,
-      paddingVertical: 10,
+      paddingVertical: 12,
       alignItems: 'center',
-      marginTop: 12,
+      marginTop: 8,
     },
-    viewDetailsButtonText: {
+    primaryBtnText: {
       color: '#FFFFFF',
       fontSize: 12,
-      fontWeight: '600',
+      fontWeight: 'bold',
     },
   });
 
   return (
     <View style={styles.container}>
-      <StudentHeader
-        title={L("Student Dashboard", "የተማሪ እይታ")}
-        navigation={navigation}
-      />
-      <ScrollView
-        style={styles.scrollView}
-        contentContainerStyle={styles.content}
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} />
-        }
-      >
-        {/* Profile Card */}
-        <View style={styles.profileCard}>
-          <View style={styles.profileIcon}>
-            <Ionicons name="person" size={28} color="#FFFFFF" />
-          </View>
-          <View style={styles.profileInfo}>
-            <Text style={styles.profileName}>
-              {user?.name || L('Student', 'ተማሪ')}
-            </Text>
-            <Text style={styles.profileEmail}>
-              {user?.email || 'student@bdu.edu'}
-            </Text>
-            <Text style={styles.profileRole}>
-              {L('Student', 'ተማሪ')}
-            </Text>
-          </View>
-        </View>
+      <StudentHeader title={L("Student Dashboard", "የተማሪ እይታ")} navigation={navigation} />
+      <ScrollView contentContainerStyle={styles.content} refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} />}>
+        
+        {/* 1. Stats - Match Frontend */}
+        <StatCard label={L("Today Status", "ዛሬ ሁኔታ")} value={getTodayStatusText()} trend={mealStatus.lunch ? L("Lunch received", "ምሳ ተቀብለዋል") : L("Lunch pending", "ምሳ ቀርቷል")} trendColor={mealStatus.lunch ? '#ECFDF5' : '#F1F5F9'} />
+        <StatCard label={L("Meals This Week", "በዚህ ሳምንት")} value="12" trend={L("Full attendance", "ሙሉ መገኘት")} trendColor="#ECFDF5" />
+        <StatCard label={L("Account Status", "የመለያ ሁኔታ")} value={L("Active", "ንቁ")} trend={L("Cafe access enabled", "ካፌ ተከፍቷል")} trendColor="#ECFDF5" />
 
-        <View style={styles.statsContainer}>
-          <View style={styles.statCard}>
-            <Text style={styles.statLabel}>{t('dashboard.todayStatus')}</Text>
-            <View style={styles.statValueContainer}>
-              <Text style={styles.statValue}>{getTodayStatus()}</Text>
-              <Text style={styles.statTrend}>{mealStatus.lunch ? L("Lunch received", "ምሳ ተቀብለዋል") : L("Lunch pending", "ምሳ ቀርቷል")}</Text>
-            </View>
-          </View>
-          <View style={styles.statCard}>
-            <Text style={styles.statLabel}>{t('dashboard.mealsThisWeek')}</Text>
-            <View style={styles.statValueContainer}>
-              <Text style={styles.statValue}>12</Text>
-              <Text style={styles.statTrend}>{L("Full attendance", "ሙሉ መገኘት")}</Text>
-            </View>
-          </View>
-          <View style={styles.statCard}>
-            <Text style={styles.statLabel}>{t('dashboard.accountStatus')}</Text>
-            <View style={styles.statValueContainer}>
-              <Text style={styles.statValue}>{t('dashboard.active')}</Text>
-              <Text style={styles.statTrend}>{L("Cafe access enabled", "ወደ ካፌ መግባት ተከፍቷል")}</Text>
-            </View>
-          </View>
-        </View>
-
-        <View style={styles.menuCard}>
-          <Text style={styles.menuTitle}>{t('dashboard.dailyMenu')}</Text>
-          <Text style={styles.menuItem}>
-            {L("Breakfast: Chechebsa + Milk", "ቁርስ: ቸቸብሳ + ወተት")}
-          </Text>
-          <Text style={styles.menuItem}>
-            {L("Lunch: Rice + Wot", "ምሳ: ሩዝ + ዎት")}
-          </Text>
-          <Text style={styles.menuItem}>
-            {L("Dinner: Pasta + Sauce", "እራት: ፓስታ + ሶስ")}
-          </Text>
-          <Text style={styles.menuNote}>
-            {L("When backend data is available, this card loads from", "ሙሉ እንቅስቃሴ ሲሠራ ይህ ካርድ ዳታን ከ")}{" "}
-            <Text style={styles.menuNoteHighlight}>GET /api/student/menu-today</Text>
-            {L(" endpoint.", " መጠቀም ይጀምራል።")}
-          </Text>
-        </View>
-
-        <View style={styles.notificationsCard}>
-          <View style={styles.notificationsHeader}>
-            <Text style={styles.notificationsTitle}>
-              {t('dashboard.notifications')}
-            </Text>
-            <TouchableOpacity
-              style={styles.viewMealStatusButton}
-              onPress={() => navigation.navigate('MealStatus')}
-            >
-              <Text style={styles.viewMealStatusButtonText}>
-                {L("View Meal Status", "የምግብ ሁኔታ ማየት")}
-              </Text>
+        {/* 2. Biometric Registration - Match Frontend exactly */}
+        <View style={styles.panel}>
+          <Text style={styles.sectionTitle}>{L("Biometric Registration", "የባዮሜትሪክ ምዝገባ")}</Text>
+          <View style={styles.biometricGrid}>
+            <TouchableOpacity style={[styles.biometricButton, styles.faceBtn]} onPress={() => navigation.navigate('FaceRegister')}>
+              <Text style={styles.biometricIcon}>📷</Text>
+              <Text style={[styles.biometricButtonText, { color: '#3B82F6' }]}>{L("Register Face", "ፊት ምዝገባ")}</Text>
+            </TouchableOpacity>
+            <TouchableOpacity style={[styles.biometricButton, styles.fingerBtn]} onPress={() => navigation.navigate('FingerprintRegister')}>
+              <MaterialIcons name="fingerprint" size={28} color="#059669" style={{marginBottom: 4}} />
+              <Text style={[styles.biometricButtonText, { color: '#059669' }]}>{L("Register Fingerprint", "አሳቢ ምዝገባ")}</Text>
             </TouchableOpacity>
           </View>
-          {notifications.map((notif, idx) => (
-            <View key={idx} style={styles.notificationItem}>
-              <Text style={styles.notificationBullet}>•</Text>
-              <Text style={[
-                styles.notificationText,
-                notif.type === 'warning' && styles.warningText
-              ]}>{notif.message}</Text>
-            </View>
-          ))}
+          <Text style={styles.biometricDesc}>{L("Register your biometric data for quick and secure cafe access.", "ዳታዎን ይመዝግቡ።")}</Text>
         </View>
 
+        {/* 3. Daily Menu */}
+        <View style={styles.panel}>
+          <Text style={styles.sectionTitle}>{L("Daily Menu", "ዕለታዊ ምናሌ")}</Text>
+          <Text style={[styles.statusText, { marginBottom: 4 }]}>• {L("Breakfast: Chechebsa + Milk", "ቁርስ: ቸቸብሳ + ወተት")}</Text>
+          <Text style={[styles.statusText, { marginBottom: 4 }]}>• {L("Lunch: Rice + Wot", "ምሳ: ሩዝ + ዎት")}</Text>
+          <Text style={styles.statusText}>• {L("Dinner: Pasta + Sauce", "እራት: ፓስታ + ሶስ")}</Text>
+        </View>
 
-        <View style={styles.mealStatusCard}>
-          <Text style={styles.mealStatusTitle}>
-            {t('dashboard.todaysMealStatus')}
-          </Text>
-          <View style={styles.mealStatusRow}>
-            <Text style={styles.mealStatusLabel}>
-              {t('dashboard.breakfast')}:
-            </Text>
-            <Text style={[
-              styles.mealStatusBadge,
-              mealStatus.breakfast ? styles.receivedBadge : styles.notReceivedBadge
-            ]}>
-              {mealStatus.breakfast ? t('dashboard.received') : t('dashboard.notReceived')}
-            </Text>
+        {/* 4. Your Biometric Status - Match Frontend exactly */}
+        <View style={styles.panel}>
+          <Text style={styles.sectionTitle}>{L("Your Biometric Status", "ባዮሜትሪክ ሁኔታ")}</Text>
+          <View style={styles.statusItem}>
+            <View style={styles.statusInfo}>
+              <Text style={[styles.statusDot, { color: '#10B981' }]}>✓</Text>
+              <Text style={styles.statusText}>{L("Face Recognition: Registered", "ፊት: ተመዝግቧል")}</Text>
+            </View>
           </View>
-          <View style={styles.mealStatusRow}>
-            <Text style={styles.mealStatusLabel}>
-              {t('dashboard.lunch')}:
-            </Text>
-            <Text style={[
-              styles.mealStatusBadge,
-              mealStatus.lunch ? styles.receivedBadge : styles.notReceivedBadge
-            ]}>
-              {mealStatus.lunch ? t('dashboard.received') : t('dashboard.notReceived')}
-            </Text>
+          <View style={styles.statusItem}>
+            <View style={styles.statusInfo}>
+              <MaterialIcons name="fingerprint" size={18} color="#F59E0B" style={{marginRight: 8}} />
+              <Text style={styles.statusText}>{L("Fingerprint (ZK): Not Registered", "አሻራ: አልተመዘገበም")}</Text>
+            </View>
+            <TouchableOpacity style={styles.regBtn} onPress={() => navigation.navigate('FingerprintRegister')}>
+              <Text style={styles.regBtnText}>{L("Register Now", "አሁኑኑ")}</Text>
+            </TouchableOpacity>
           </View>
-          <View style={styles.mealStatusRow}>
-            <Text style={styles.mealStatusLabel}>
-              {t('dashboard.dinner')}:
-            </Text>
-            <Text style={[
-              styles.mealStatusBadge,
-              mealStatus.dinner ? styles.receivedBadge : styles.notReceivedBadge
-            ]}>
-              {mealStatus.dinner ? t('dashboard.received') : t('dashboard.notReceived')}
-            </Text>
+        </View>
+
+        {/* 5. Today's Meal Status - Match Frontend exactly */}
+        <View style={styles.panel}>
+          <Text style={styles.sectionTitle}>{L("Today's Meal Status", "ዛሬ የምግብ ሁኔታ")}</Text>
+          <View style={styles.mealRow}>
+            <Text style={styles.mealLabel}>{L("Breakfast:", "ቁርስ:")}</Text>
+            <View style={[styles.mealBadge, mealStatus.breakfast ? styles.receivedBadge : styles.notReceivedBadge]}>
+              <Text style={mealStatus.breakfast ? styles.receivedText : styles.notReceivedText}>{mealStatus.breakfast ? L("Received", "ተቀብለዋል") : L("Not received", "አልተቀበለም")}</Text>
+            </View>
           </View>
-          <TouchableOpacity
-            style={styles.viewDetailsButton}
-            onPress={() => navigation.navigate('MealStatus')}
-          >
-            <Text style={styles.viewDetailsButtonText}>
-              {t('dashboard.viewFullDetails')}
-            </Text>
+          <View style={styles.mealRow}>
+            <Text style={styles.mealLabel}>{L("Lunch:", "ምሳ:")}</Text>
+            <View style={[styles.mealBadge, mealStatus.lunch ? styles.receivedBadge : styles.notReceivedBadge]}>
+              <Text style={mealStatus.lunch ? styles.receivedText : styles.notReceivedText}>{mealStatus.lunch ? L("Received", "ተቀብለዋል") : L("Not received", "አልተቀበለም")}</Text>
+            </View>
+          </View>
+          <View style={styles.mealRow}>
+            <Text style={styles.mealLabel}>{L("Dinner:", "እራት:")}</Text>
+            <View style={[styles.mealBadge, mealStatus.dinner ? styles.receivedBadge : styles.notReceivedBadge]}>
+              <Text style={mealStatus.dinner ? styles.receivedText : styles.notReceivedText}>{mealStatus.dinner ? L("Received", "ተቀብለዋል") : L("Not received", "አልተቀበለም")}</Text>
+            </View>
+          </View>
+          <TouchableOpacity style={styles.primaryBtn} onPress={() => navigation.navigate('MealStatus')}>
+            <Text style={styles.primaryBtnText}>{L("View Full Details", "ሙሉ ዝርዝር")}</Text>
           </TouchableOpacity>
         </View>
+
       </ScrollView>
     </View>
   );

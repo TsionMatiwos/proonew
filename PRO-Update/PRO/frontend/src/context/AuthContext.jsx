@@ -31,6 +31,27 @@ export const AuthProvider = ({ children }) => {
       else if (u.role === "CafeStaff") navigate("/staff");
       else navigate("/student");
     } catch (error) {
+      console.warn("API login failed, checking for mock credentials...", error.message);
+
+      // Fallback for development/offline mode
+      if (email === "student@bdu.edu" && password === "Student@123") {
+        const mockUser = {
+          id: "mock-123",
+          name: "Demo Student",
+          email: "student@bdu.edu",
+          role: "Student",
+        };
+        const mockToken = "mock-token-123";
+
+        localStorage.setItem("token", mockToken);
+        localStorage.setItem("user", JSON.stringify(mockUser));
+        setToken(mockToken);
+        setUser(mockUser);
+
+        navigate("/student");
+        return;
+      }
+
       throw error;
     } finally {
       setLoading(false);

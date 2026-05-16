@@ -19,18 +19,23 @@ const mealRecordSchema = new mongoose.Schema(
     },
     mealType: {
       type: String,
-      enum: ["Breakfast", "Lunch", "Dinner"],
+      enum: ["Breakfast", "Lunch", "Dinner", "breakfast", "lunch", "dinner"],
       required: true,
     },
     verifiedBy: {
+      type: mongoose.Schema.Types.Mixed,
+      ref: "User",
+      required: false,
+    },
+    servedBy: {
       type: mongoose.Schema.Types.ObjectId,
       ref: "User",
-      required: true,
+      required: false,
     },
     // Verification method
     verificationMethod: {
       type: String,
-      enum: ["face", "manual", "qr", "special"],
+      enum: ["face", "manual", "qr", "special", "fingerprint"],
       default: "face"
     },
     // Verification status

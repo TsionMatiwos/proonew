@@ -24,18 +24,18 @@ export const AdminMenu = () => {
     e.preventDefault();
     try {
       await API.post("/admin/menu", menu);
-      alert(L("Success: Daily menu saved.", "ተሳክቷል: ዕለታዊ ምናሌ ተቀምጧል።"));
+      alert(L("Success: Daily menu saved.", "ተሳክቷል: ዕለታዊ ምግብ ተቀምጧል።"));
     } catch (err) {
       alert(getErrorMessage(err, L("Error: Failed to save menu.", "ስህተት: ምናሌን ማስቀመጥ አልተሳካም።")));
     }
   };
 
   return (
-    <Layout title={L("Admin • Daily Menu Management", "አስተዳዳሪ • ዕለታዊ ምናሌ አስተዳደር")}>
+    <Layout title={L("Admin • Daily Menu Management", "አስተዳዳሪ • ዕለታዊ ምግብ ")}>
       <form onSubmit={handleSave} className="glass-panel rounded-2xl p-4 space-y-3 max-w-xl">
         <h3 className={`text-sm font-semibold ${isDark ? "text-slate-50" : "text-slate-900"}`}>{L("Publish / Edit Daily Menu", "ዕለታዊ ምናሌ ላክ / አርም")}</h3>
         <p className={`text-xs ${isDark ? "text-slate-200" : "text-slate-600"}`}>
-          {L("This form sends menu data to", "ይህ ፎርም የምናሌ ዳታን ወደ")}{" "}
+          {L("This form sends menu data to", "ይህ ፎርም የምግብ ዳታን ወደ")}{" "}
           <span className={isDark ? "text-slate-50" : "text-slate-700"}>POST /api/admin/menu</span>.
         </p>
         <div className="space-y-1 text-xs">
@@ -55,7 +55,7 @@ export const AdminMenu = () => {
             name="breakfast"
             value={menu.breakfast}
             onChange={handleChange}
-            placeholder={L("e.g. Chechebsa + Milk", "ለምሳሌ: ቸቸብሳ + ወተት")}
+            placeholder={L("e.g. Chechebsa + Milk", "ለምሳሌ: ጨጨብሳ + ወተት")}
           />
         </div>
         <div className="space-y-1 text-xs">
@@ -65,7 +65,7 @@ export const AdminMenu = () => {
             name="lunch"
             value={menu.lunch}
             onChange={handleChange}
-            placeholder={L("e.g. Rice + Wot", "ለምሳሌ: ሩዝ + ዎት")}
+            placeholder={L("e.g. Rice + Wot", "ለምሳሌ: ሩዝ + ወጥ")}
           />
         </div>
         <div className="space-y-1 text-xs">
@@ -79,7 +79,7 @@ export const AdminMenu = () => {
           />
         </div>
         <button type="submit" className="btn-primary w-full text-xs">
-          {L("Save Menu", "ምናሌ አስቀምጥ")}
+          {L("Save Menu", "ምግብ አስቀምጥ")}
         </button>
       </form>
     </Layout>

@@ -11,6 +11,7 @@ import {
   Platform,
   ScrollView,
 } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
@@ -20,8 +21,8 @@ export const LoginScreen = ({ navigation }) => {
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const { login } = useAuth();
-  const { t, L, lang, toggle } = useLanguage();
-  const { colors } = useTheme();
+   const { t, L, lang, toggle } = useLanguage();
+  const { colors, isDark, toggleTheme } = useTheme();
 
   const handleLogin = async () => {
     if (!email.trim() || !password.trim()) {
@@ -55,10 +56,18 @@ export const LoginScreen = ({ navigation }) => {
     }
   };
 
+  const handleBypass = async () => {
+    setEmail('student@bdu.edu');
+    setPassword('Student@123');
+    setLoading(true);
+    const result = await login({ email: 'student@bdu.edu', password: 'Student@123' });
+    setLoading(false);
+  };
+
   const styles = StyleSheet.create({
     container: {
       flex: 1,
-      backgroundColor: '#FFFFFF',
+      backgroundColor: colors.background,
     },
     scrollContainer: {
       flexGrow: 1,
@@ -68,26 +77,27 @@ export const LoginScreen = ({ navigation }) => {
     header: {
       marginBottom: 32,
     },
-    languageToggleHeader: {
-      alignItems: 'flex-end',
+     togglesHeader: {
+      flexDirection: 'row',
+      justifyContent: 'flex-end',
+      gap: 12,
       marginBottom: 16,
     },
-    languageButton: {
+     iconButton: {
       borderWidth: 1,
-      borderColor: '#E5E7EB',
       borderRadius: 8,
       paddingHorizontal: 12,
       paddingVertical: 6,
+      justifyContent: 'center',
+      alignItems: 'center',
     },
     languageButtonText: {
       fontSize: 12,
-      color: '#374151',
       fontWeight: '600',
     },
-    title: {
+     title: {
       fontSize: 28,
       fontWeight: 'bold',
-      color: '#111827',
       marginBottom: 8,
     },
     subtitle: {
@@ -96,12 +106,12 @@ export const LoginScreen = ({ navigation }) => {
       marginBottom: 24,
     },
     quickAccounts: {
-      backgroundColor: '#F9FAFB',
+      backgroundColor: isDark ? 'rgba(255,255,255,0.05)' : '#F9FAFB',
       borderRadius: 16,
       padding: 16,
       marginBottom: 24,
       borderWidth: 1,
-      borderColor: '#E5E7EB',
+      borderColor: colors.border,
     },
     quickAccountsTitle: {
       fontSize: 14,
@@ -126,12 +136,12 @@ export const LoginScreen = ({ navigation }) => {
       color: '#6B7280',
     },
     form: {
-      backgroundColor: '#F9FAFB',
+      backgroundColor: colors.card,
       borderRadius: 16,
       padding: 24,
       marginBottom: 24,
       borderWidth: 1,
-      borderColor: '#E5E7EB',
+      borderColor: colors.border,
     },
     formTitle: {
       fontSize: 18,
@@ -168,10 +178,21 @@ export const LoginScreen = ({ navigation }) => {
     loginButtonDisabled: {
       backgroundColor: '#D1D5DB',
     },
-    loginButtonText: {
+     loginButtonText: {
       color: '#FFFFFF',
       fontSize: 16,
       fontWeight: '600',
+    },
+    bypassButton: {
+      marginTop: 16,
+      paddingVertical: 10,
+      alignItems: 'center',
+    },
+    bypassButtonText: {
+      color: '#3B82F6',
+      fontSize: 14,
+      fontWeight: '500',
+      textDecorationLine: 'underline',
     },
   });
 
@@ -181,15 +202,18 @@ export const LoginScreen = ({ navigation }) => {
       behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
     >
       <ScrollView contentContainerStyle={styles.scrollContainer}>
-        <View style={styles.header}>
-          <View style={styles.languageToggleHeader}>
-            <TouchableOpacity style={styles.languageButton} onPress={toggle}>
-              <Text style={styles.languageButtonText}>
+         <View style={styles.header}>
+          <View style={styles.togglesHeader}>
+            <TouchableOpacity style={[styles.iconButton, { borderColor: colors.border }]} onPress={toggle}>
+              <Text style={[styles.languageButtonText, { color: colors.text }]}>
                 {lang === 'am' ? 'EN' : 'አማ'}
               </Text>
             </TouchableOpacity>
+            <TouchableOpacity style={[styles.iconButton, { borderColor: colors.border }]} onPress={toggleTheme}>
+              <Ionicons name={isDark ? 'sunny' : 'moon'} size={18} color={colors.text} />
+            </TouchableOpacity>
           </View>
-          <Text style={styles.title}>Bahir Dar University</Text>
+          <Text style={[styles.title, { color: colors.text }]}>Bahir Dar University</Text>
           <Text style={styles.subtitle}>University Cafe Management</Text>
         </View>
 
@@ -236,7 +260,7 @@ export const LoginScreen = ({ navigation }) => {
             />
           </View>
 
-          <TouchableOpacity
+           <TouchableOpacity
             style={[styles.loginButton, loading && styles.loginButtonDisabled]}
             onPress={handleLogin}
             disabled={loading}
@@ -248,6 +272,16 @@ export const LoginScreen = ({ navigation }) => {
                 {L('Sign in', 'መግቢያ')}
               </Text>
             )}
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={styles.bypassButton}
+            onPress={handleBypass}
+            disabled={loading}
+          >
+            <Text style={styles.bypassButtonText}>
+              {L('Bypass Login (Demo Mode)', 'በዴሞ መግቢያ ይለፉ')}
+            </Text>
           </TouchableOpacity>
         </View>
       </ScrollView>

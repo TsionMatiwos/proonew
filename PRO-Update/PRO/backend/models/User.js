@@ -33,6 +33,11 @@ const userSchema = new mongoose.Schema(
       trim: true,
       maxlength: 20 
     },
+    accountNumber: {
+      type: String,
+      trim: true,
+      maxlength: 50
+    },
     // Contact Information
     email: { 
       type: String, 
@@ -52,15 +57,16 @@ const userSchema = new mongoose.Schema(
       required: true,
       minlength: 6 
     },
+    mustChangePassword: {
+      type: Boolean,
+      default: false,
+    },
+    defaultLoginPassword: {
+      type: String,
+      trim: true,
+      maxlength: 120,
+    },
     lastLogin: {
-      type: Date,
-      default: null
-    },
-    loginAttempts: {
-      type: Number,
-      default: 0
-    },
-    lockUntil: {
       type: Date,
       default: null
     },
@@ -74,6 +80,16 @@ const userSchema = new mongoose.Schema(
       type: String,
       enum: ["user_management", "menu_management", "reports", "analytics", "face_verification", "special_registration"]
     }],
+    // User Type and Access Control
+    userType: {
+      type: String,
+      enum: ["cafe", "special-cafe", "non-cafe"],
+      default: "cafe",
+    },
+    canLogin: {
+      type: Boolean,
+      default: true,
+    },
     // Student Status
     isCafeStudent: {
       type: Boolean,
@@ -148,6 +164,54 @@ const userSchema = new mongoose.Schema(
     lastModifiedById: {
       type: mongoose.Schema.Types.ObjectId,
       ref: "User"
+    },
+    // WebAuthn Biometric Credential Fields (FIDO2 Standard)
+    webAuthnCredential: {
+      credentialId: {
+        type: String,
+        default: undefined
+      },
+      publicKey: {
+        type: String,
+        default: undefined
+      },
+      counter: {
+        type: Number,
+        default: 0
+      }
+    },
+    biometricRegistered: {
+      type: Boolean,
+      default: false
+    },
+    biometricRegisteredAt: {
+      type: Date,
+      default: undefined
+    },
+    lastBiometricVerification: {
+      type: Date,
+      default: undefined
+    },
+    // NEW: Deterministic fingerprint ID for simulation
+    fingerprintId: {
+      type: String,
+      unique: true,
+      sparse: true
+    },
+    // Legacy fingerprint fields (deprecated, kept for backward compatibility)
+    fingerprintData: {
+      type: [Number],
+      default: undefined
+    },
+    fingerprintRegistered: {
+      type: Boolean,
+      default: false
+    },
+    fingerprintRegisteredAt: {
+      type: Date
+    },
+    lastFingerprintVerification: {
+      type: Date
     }
   },
   { 
@@ -157,8 +221,8 @@ const userSchema = new mongoose.Schema(
       transform: function(doc, ret) {
         delete ret.password;
         delete ret.faceEmbedding;
-        delete ret.loginAttempts;
-        delete ret.lockUntil;
+        delete ret.fingerprintData;
+        delete ret.webAuthnCredential;
         return ret;
       }
     }

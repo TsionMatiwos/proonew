@@ -12,8 +12,8 @@ import { StudentHeader } from '../components/StudentHeader';
 import api from '../services/api';
 
 export const MenuScreen = ({ navigation }) => {
-  const { t, L } = useLanguage();
-  const { colors } = useTheme();
+  const { lang, L } = useLanguage();
+  const { colors, isDark } = useTheme();
   const [menu, setMenu] = useState({
     date: new Date().toDateString(),
     breakfast: "",
@@ -21,10 +21,6 @@ export const MenuScreen = ({ navigation }) => {
     dinner: "",
   });
   const [refreshing, setRefreshing] = useState(false);
-
-  useEffect(() => {
-    loadMenu();
-  }, []);
 
   const loadMenu = async () => {
     try {
@@ -37,10 +33,14 @@ export const MenuScreen = ({ navigation }) => {
           dinner: res.data.dinner || "",
         });
       }
-    } catch (error) {
-      // Fallback: keep default
+    } catch (err) {
+      // fallback
     }
   };
+
+  useEffect(() => {
+    loadMenu();
+  }, []);
 
   const onRefresh = async () => {
     setRefreshing(true);
@@ -51,86 +51,85 @@ export const MenuScreen = ({ navigation }) => {
   const styles = StyleSheet.create({
     container: {
       flex: 1,
-      backgroundColor: '#F1F5F9',
-    },
-    scrollView: {
-      flex: 1,
+      backgroundColor: colors.background,
     },
     content: {
       padding: 16,
     },
-    menuCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
-      borderRadius: 16,
-      padding: 16,
+    glassPanel: {
+      backgroundColor: colors.card,
+      borderRadius: 24,
+      padding: 24,
       borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
+      borderColor: colors.border,
       shadowColor: '#000',
-      shadowOffset: {
-        width: 0,
-        height: 2,
-      },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
+      shadowOffset: { width: 0, height: 4 },
+      shadowOpacity: 0.1,
+      shadowRadius: 12,
+      elevation: 4,
     },
-    menuTitle: {
-      fontSize: 14,
-      fontWeight: '600',
-      color: '#0F172A',
-      marginBottom: 12,
+    title: {
+      fontSize: 16,
+      fontWeight: 'bold',
+      color: colors.text,
+      marginBottom: 20,
     },
     menuItem: {
-      fontSize: 12,
-      color: '#334155',
-      marginBottom: 6,
+      flexDirection: 'row',
+      marginBottom: 16,
+      alignItems: 'center',
     },
-    menuNote: {
+    mealType: {
+      fontSize: 14,
+      fontWeight: 'bold',
+      color: colors.textSecondary,
+      width: 100,
+    },
+    mealContent: {
+      fontSize: 14,
+      color: colors.text,
+      flex: 1,
+    },
+    note: {
       fontSize: 11,
-      marginTop: 8,
-      color: '#64748B',
+      color: colors.textSecondary,
+      marginTop: 20,
+      lineHeight: 16,
     },
-    menuNoteHighlight: {
-      fontWeight: '600',
-      color: '#334155',
+    endpoint: {
+      fontWeight: 'bold',
+      color: colors.text,
     },
   });
 
   return (
     <View style={styles.container}>
-      <StudentHeader
-        title={L("Today's Menu", "የዛሬ ምናሌ")}
-        navigation={navigation}
-      />
+      <StudentHeader title={L("Today's Menu", "የዛሬ ምናሌ")} navigation={navigation} />
       <ScrollView
-        style={styles.scrollView}
         contentContainerStyle={styles.content}
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} />
-        }
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} />}
       >
-        <View style={styles.menuCard}>
-          <Text style={styles.menuTitle}>
-            {L("Menu for", "ለ")} {menu.date}
-          </Text>
-          <Text style={styles.menuItem}>
-            <Text style={[styles.menuItem, { fontWeight: '600' }]}>
-              {L("Breakfast:", "ቁርስ:")}
-            </Text> {menu.breakfast || L("Not set yet", "እስካሁን አልተመዘገበም")}
-          </Text>
-          <Text style={styles.menuItem}>
-            <Text style={[styles.menuItem, { fontWeight: '600' }]}>
-              {L("Lunch:", "ምሳ:")}
-            </Text> {menu.lunch || L("Not set yet", "እስካሁን አልተመዘገበም")}
-          </Text>
-          <Text style={styles.menuItem}>
-            <Text style={[styles.menuItem, { fontWeight: '600' }]}>
-              {L("Dinner:", "እራት:")}
-            </Text> {menu.dinner || L("Not set yet", "እስካሁን አልተመዘገበም")}
-          </Text>
-          <Text style={styles.menuNote}>
+        <View style={styles.glassPanel}>
+          <Text style={styles.title}>{L("Menu for", "ለ")} {menu.date}</Text>
+          
+          <View style={styles.menuItem}>
+            <Text style={styles.mealType}>{L("Breakfast:", "ቁርስ:")}</Text>
+            <Text style={styles.mealContent}>{menu.breakfast || L("Not set yet", "እስካሁን አልተመዘገበም")}</Text>
+          </View>
+
+          <View style={styles.menuItem}>
+            <Text style={styles.mealType}>{L("Lunch:", "ምሳ:")}</Text>
+            <Text style={styles.mealContent}>{menu.lunch || L("Not set yet", "እስካሁን አልተመዘገበም")}</Text>
+          </View>
+
+          <View style={styles.menuItem}>
+            <Text style={styles.mealType}>{L("Dinner:", "እራት:")}</Text>
+            <Text style={styles.mealContent}>{menu.dinner || L("Not set yet", "እስካሁን አልተመዘገበም")}</Text>
+          </View>
+
+          <Text style={styles.note}>
             {L("This page loads daily menu data from", "ይህ ገጽ የዕለታዊ ምናሌ ዳታን ይጭናል ከ")}{" "}
-            <Text style={styles.menuNoteHighlight}>GET /api/student/menu-today</Text>.
+            <Text style={styles.endpoint}>GET /api/student/menu-today</Text>
           </Text>
         </View>
       </ScrollView>

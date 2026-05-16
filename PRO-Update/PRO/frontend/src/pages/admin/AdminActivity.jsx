@@ -35,6 +35,9 @@ export const AdminActivity = () => {
     const labels = {
       meal_recorded: L("Meal Recorded", "ምግብ ተመዝግቧል"),
       user_created: L("User Created", "ተጠቃሚ ተመዝግቧል"),
+      menu_published: L("Menu Published", "የዕለታዊ ምናሌ ታትሟል"),
+      face_registered: L("Face Registered", "ፊት ተመዝግቧል"),
+      special_case_registered: L("Special-case Registered", "ልዩ ጉዳይ ተመዝግቧል"),
     };
     return labels[type] || type;
   };
@@ -42,7 +45,32 @@ export const AdminActivity = () => {
   const getActivityTypeColor = (type) => {
     return type === "meal_recorded"
       ? (isDark ? "text-emerald-300" : "text-emerald-700")
-      : (isDark ? "text-blue-300" : "text-blue-700");
+      : type === "menu_published"
+        ? (isDark ? "text-indigo-300" : "text-indigo-700")
+        : type === "face_registered"
+          ? (isDark ? "text-fuchsia-300" : "text-fuchsia-700")
+          : type === "special_case_registered"
+            ? (isDark ? "text-amber-300" : "text-amber-700")
+            : (isDark ? "text-blue-300" : "text-blue-700");
+  };
+
+  const getUserTypeLabel = (userType) => {
+    const map = {
+      "cafe": L("Cafe", "ካፌ"),
+      "non-cafe": L("Non-Cafe", "ያልሆነ ካፌ"),
+      "special-cafe": L("Special Cafe", "ልዩ ካፌ"),
+      "Admin": L("Admin", "አስተዳዳሪ"),
+      "CafeStaff": L("Cafe Staff", "የካፌ ሰራተኛ"),
+      "Student": L("Student", "ተማሪ"),
+    };
+    return map[userType] || userType || L("Unknown", "ያልታወቀ");
+  };
+
+  const getUserTypeBadgeClass = (userType) => {
+    if (userType === "special-cafe") return isDark ? "bg-purple-500/20 text-purple-300" : "bg-purple-100 text-purple-700";
+    if (userType === "cafe") return isDark ? "bg-emerald-500/20 text-emerald-300" : "bg-emerald-100 text-emerald-700";
+    if (userType === "non-cafe") return isDark ? "bg-amber-500/20 text-amber-300" : "bg-amber-100 text-amber-700";
+    return isDark ? "bg-slate-700/50 text-slate-200" : "bg-slate-100 text-slate-700";
   };
 
   return (
@@ -79,6 +107,15 @@ export const AdminActivity = () => {
                   </span>
                 )
               },
+                {
+                  key: "userType",
+                  label: L("User Type", "የተጠቃሚ አይነት"),
+                  formatter: (val) => (
+                    <span className={`px-2 py-1 rounded-full text-[10px] font-semibold ${getUserTypeBadgeClass(val)}`}>
+                      {getUserTypeLabel(val)}
+                    </span>
+                  ),
+                },
               { key: "description", label: L("Description", "መግለጫ") },
               { key: "user", label: L("User", "ተጠቃሚ") },
               {

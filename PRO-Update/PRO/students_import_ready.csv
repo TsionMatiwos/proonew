@@ -1,0 +1,9 @@
+name,email,studentId,registrarId,department,year,program,status,password
+Abel Tesfaye,abel.tesfaye@bdu.edu,CS-2025-001,REG-CS-001,Computer Science,3rd Year,Regular,Active,default001
+Hana Bekele,hana.bekele@bdu.edu,IS-2025-002,REG-IS-002,Information Systems,2nd Year,Extension,Active,default002
+Samuel Girma,samuel.girma@bdu.edu,SE-2025-003,REG-SE-003,Software Engineering,4th Year,Regular,Inactive,default003
+Marta Alemu,marta.alemu@bdu.edu,CS-2025-004,REG-CS-004,Computer Science,1st Year,Regular,Active,default004
+Dawit Kebede,dawit.kebede@bdu.edu,IT-2025-005,REG-IT-005,Information Technology,3rd Year,Regular,Active,default005
+Selamawit Tadesse,selamawit.tadesse@bdu.edu,SE-2025-006,REG-SE-006,Software Engineering,2nd Year,Extension,Active,default006
+Yonas Mekonnen,yonas.mekonnen@bdu.edu,CS-2025-007,REG-CS-007,Computer Science,4th Year,Regular,Active,default007
+Bethelhem Desta,bethelhem.desta@bdu.edu,IS-2025-008,REG-IS-008,Information Systems,1st Year,Regular,Inactive,default008

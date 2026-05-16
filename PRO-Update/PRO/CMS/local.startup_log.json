@@ -1,0 +1,2508 @@
+[{
+  "_id": "DESKTOP-PK86BAT-1771444645630",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-02-18T19:57:25.000Z"
+  },
+  "startTimeLocal": "Wed Feb 18 21:57:25.630",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "28856"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1771812345999",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-02-23T02:05:45.000Z"
+  },
+  "startTimeLocal": "Mon Feb 23 04:05:45.999",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4568"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1771927699251",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-02-24T10:08:19.000Z"
+  },
+  "startTimeLocal": "Tue Feb 24 12:08:19.251",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4528"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1772128957567",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-02-26T18:02:37.000Z"
+  },
+  "startTimeLocal": "Thu Feb 26 20:02:37.567",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4800"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1772216137222",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-02-27T18:15:37.000Z"
+  },
+  "startTimeLocal": "Fri Feb 27 20:15:37.222",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4736"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1772637756201",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-04T15:22:36.000Z"
+  },
+  "startTimeLocal": "Wed Mar  4 17:22:36.201",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "3152"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1773240093797",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-11T14:41:33.000Z"
+  },
+  "startTimeLocal": "Wed Mar 11 16:41:33.797",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4708"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1773567426266",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-15T09:37:06.000Z"
+  },
+  "startTimeLocal": "Sun Mar 15 11:37:06.266",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4580"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1773567541369",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-15T09:39:01.000Z"
+  },
+  "startTimeLocal": "Sun Mar 15 11:39:01.369",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4864"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1774423788128",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-25T07:29:48.000Z"
+  },
+  "startTimeLocal": "Wed Mar 25 09:29:48.128",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4488"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1774607967843",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-27T10:39:27.000Z"
+  },
+  "startTimeLocal": "Fri Mar 27 12:39:27.843",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4636"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1774626036059",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-27T15:40:36.000Z"
+  },
+  "startTimeLocal": "Fri Mar 27 17:40:36.059",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4700"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1774954668154",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-03-31T10:57:48.000Z"
+  },
+  "startTimeLocal": "Tue Mar 31 12:57:48.154",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4724"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1775012609197",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-01T03:03:29.000Z"
+  },
+  "startTimeLocal": "Wed Apr  1 05:03:29.197",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4516"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1775026334774",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-01T06:52:14.000Z"
+  },
+  "startTimeLocal": "Wed Apr  1 08:52:14.774",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4788"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1775028658793",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-01T07:30:58.000Z"
+  },
+  "startTimeLocal": "Wed Apr  1 09:30:58.793",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4924"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1775064921116",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-01T17:35:21.000Z"
+  },
+  "startTimeLocal": "Wed Apr  1 19:35:21.116",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4560"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1775065581302",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-01T17:46:21.000Z"
+  },
+  "startTimeLocal": "Wed Apr  1 19:46:21.302",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4908"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1775112226538",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-02T06:43:46.000Z"
+  },
+  "startTimeLocal": "Thu Apr  2 08:43:46.538",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4660"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1775150764010",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-02T17:26:04.000Z"
+  },
+  "startTimeLocal": "Thu Apr  2 19:26:04.010",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4948"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776307233345",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-16T02:40:33.000Z"
+  },
+  "startTimeLocal": "Thu Apr 16 04:40:33.345",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "5028"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776313079455",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-16T04:17:59.000Z"
+  },
+  "startTimeLocal": "Thu Apr 16 06:17:59.455",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4804"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776447182601",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-17T17:33:02.000Z"
+  },
+  "startTimeLocal": "Fri Apr 17 19:33:02.601",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4552"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776593049834",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-19T10:04:09.000Z"
+  },
+  "startTimeLocal": "Sun Apr 19 12:04:09.834",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4376"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776593202685",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-19T10:06:42.000Z"
+  },
+  "startTimeLocal": "Sun Apr 19 12:06:42.685",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4712"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776618827177",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-19T17:13:47.000Z"
+  },
+  "startTimeLocal": "Sun Apr 19 19:13:47.177",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4504"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776719049713",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-20T21:04:09.000Z"
+  },
+  "startTimeLocal": "Mon Apr 20 23:04:09.713",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4724"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776720003030",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-20T21:20:03.000Z"
+  },
+  "startTimeLocal": "Mon Apr 20 23:20:03.030",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4512"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1776748186632",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-21T05:09:46.000Z"
+  },
+  "startTimeLocal": "Tue Apr 21 07:09:46.632",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4572"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1777038084867",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-24T13:41:24.000Z"
+  },
+  "startTimeLocal": "Fri Apr 24 15:41:24.867",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4464"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1777088460642",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-25T03:41:00.000Z"
+  },
+  "startTimeLocal": "Sat Apr 25 05:41:00.642",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4812"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1777286546425",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-27T10:42:26.000Z"
+  },
+  "startTimeLocal": "Mon Apr 27 12:42:26.425",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4496"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1777344039073",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-28T02:40:39.000Z"
+  },
+  "startTimeLocal": "Tue Apr 28 04:40:39.073",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4784"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1777451745649",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-29T08:35:45.000Z"
+  },
+  "startTimeLocal": "Wed Apr 29 10:35:45.649",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4648"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1777535714924",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-04-30T07:55:14.000Z"
+  },
+  "startTimeLocal": "Thu Apr 30 09:55:14.924",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "5036"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1777867790023",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-05-04T04:09:50.000Z"
+  },
+  "startTimeLocal": "Mon May  4 06:09:50.023",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4460"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1778013167079",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-05-05T20:32:47.000Z"
+  },
+  "startTimeLocal": "Tue May  5 22:32:47.079",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4408"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+},
+{
+  "_id": "DESKTOP-PK86BAT-1778608516102",
+  "hostname": "DESKTOP-PK86BAT",
+  "startTime": {
+    "$date": "2026-05-12T17:55:16.000Z"
+  },
+  "startTimeLocal": "Tue May 12 19:55:16.102",
+  "cmdLine": {
+    "config": "C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.cfg",
+    "net": {
+      "bindIp": "127.0.0.1",
+      "port": 27017
+    },
+    "service": true,
+    "storage": {
+      "dbPath": "C:\\Program Files\\MongoDB\\Server\\8.2\\data"
+    },
+    "systemLog": {
+      "destination": "file",
+      "logAppend": true,
+      "path": "C:\\Program Files\\MongoDB\\Server\\8.2\\log\\mongod.log"
+    }
+  },
+  "pid": {
+    "$numberLong": "4784"
+  },
+  "buildinfo": {
+    "version": "8.2.5",
+    "versionArray": [
+      8,
+      2,
+      5,
+      0
+    ],
+    "gitVersion": "a471a13094434666c48a1f75451f2efa49f8f5df",
+    "targetMinOS": "Windows 7/Windows Server 2008 R2",
+    "modules": [],
+    "allocator": "tcmalloc-gperf",
+    "javascriptEngine": "mozjs",
+    "sysinfo": "deprecated",
+    "openssl": {
+      "running": "Windows SChannel"
+    },
+    "buildEnvironment": {
+      "distmod": "windows",
+      "distarch": "",
+      "cc": "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.31.31103/bin/HostX64/x64/cl.exe: version unknown",
+      "ccflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "cxx": "None: version unknown",
+      "cxxflags": "/nologo /DNOMINMAX /D_CRT_SECURE_NO_DEPRECATE /D_CRT_SECURE_NO_WARNINGS /bigobj /Zm500 /EHsc /wd4351 /wd4291 /wd4250 /wd4996 /std:c++20 /utf-8 /diagnostics:caret /errorReport:none /permissive- /Zc:__cplusplus /Zc:sizedDealloc /volatile:iso /fp:strict /showIncludes /O2 /Oy- /DNDEBUG /wd4117 -D__DATE__=\"redacted\" -D__TIMESTAMP__=\"redacted\" -D__TIME__=\"redacted\" /Zc:inline /D_WIN32_WINNT=0x0A00 /DBOOST_USE_WINAPI_VERSION=0x0A00 /DNTDDI_VERSION=0x0A000000 -Isrc -I$(GENDIR)/src -I$(GENDIR)/src/mongo/db/modules/enterprise/src -Isrc/mongo/db/modules/enterprise/src -Isrc/third_party/valgrind/include /WX /W3 /Z7 /O2 /Oy- /wd4068 /wd4244 /wd4267 /wd4290 /wd4351 /wd4355 /wd4373 /wd4800 /wd4251 /wd4291 /we4013 /we4099 /we4930 /Gw /Gy /Zc:inline -Iexternal/windows_sasl/include",
+      "linkflags": "/nologo /SUBSYSTEM:CONSOLE /MACHINE:X64 /NODEFAULTLIB:library /DEBUG /INCREMENTAL:NO /LARGEADDRESSAWARE /OPT:REF /LIBPATH:external/windows_sasl/lib bcrypt.lib Dnsapi.lib Crypt32.lib Version.lib Winmm.lib Iphlpapi.lib Pdh.lib kernel32.lib shell32.lib ws2_32.lib DbgHelp.lib Psapi.lib Secur32.lib",
+      "target_arch": "",
+      "target_os": "windows",
+      "cppdefines": "BOOST_ALL_NO_LIB BOOST_ALL_NO_LIB _UNICODE UNICODE _SILENCE_CXX17_ALLOCATOR_VOID_DEPRECATION_WARNING _SILENCE_CXX17_OLD_ALLOCATOR_MEMBERS_DEPRECATION_WARNING _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS _CONSOLE _CRT_SECURE_NO_WARNINGS _ENABLE_EXTENDED_ALIGNED_STORAGE _SCL_SECURE_NO_WARNINGS NDEBUG BOOST_ENABLE_ASSERT_DEBUG_HANDLER BOOST_FILESYSTEM_NO_CXX20_ATOMIC_REF BOOST_LOG_NO_SHORTHAND_NAMES BOOST_LOG_USE_NATIVE_SYSLOG BOOST_LOG_WITHOUT_THREAD_ATTR BOOST_MATH_NO_LONG_DOUBLE_MATH_FUNCTIONS BOOST_SYSTEM_NO_DEPRECATED BOOST_THREAD_USES_DATETIME BOOST_THREAD_VERSION=5 ABSL_FORCE_ALIGNED_ACCESS PCRE2_STATIC SAFEINT_USE_INTRINSICS=0"
+    },
+    "bits": 64,
+    "debug": false,
+    "maxBsonObjectSize": {
+      "$numberLong": "16777216"
+    },
+    "storageEngines": [
+      "devnull",
+      "wiredTiger"
+    ]
+  }
+}]

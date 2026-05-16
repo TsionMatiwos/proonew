@@ -1,0 +1,630 @@
+[{
+  "_id": {
+    "$oid": "69b676e8ddc76436d82ea74f"
+  },
+  "date": {
+    "$date": "2026-03-14T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "Welcome back students!",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-15T09:07:52.851Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-15T09:07:52.851Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69b676e8ddc76436d82ea751"
+  },
+  "date": {
+    "$date": "2026-03-15T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-15T09:07:52.863Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-15T09:07:52.863Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69b676e8ddc76436d82ea753"
+  },
+  "date": {
+    "$date": "2026-03-16T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-15T09:07:52.868Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-15T09:07:52.868Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69b676e8ddc76436d82ea755"
+  },
+  "date": {
+    "$date": "2026-03-17T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-15T09:07:52.873Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-15T09:07:52.873Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69b676e8ddc76436d82ea757"
+  },
+  "date": {
+    "$date": "2026-03-18T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-15T09:07:52.880Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-15T09:07:52.880Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69b676e8ddc76436d82ea759"
+  },
+  "date": {
+    "$date": "2026-03-19T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-15T09:07:52.886Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-15T09:07:52.886Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69b676e8ddc76436d82ea75b"
+  },
+  "date": {
+    "$date": "2026-03-20T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-15T09:07:52.891Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-15T09:07:52.891Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66a9e4fbd70f2d3102e5c"
+  },
+  "date": {
+    "$date": "2026-04-02T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:31:42.064Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:31:42.064Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66a9e4fbd70f2d3102e5e"
+  },
+  "date": {
+    "$date": "2026-04-03T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:31:42.322Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:31:42.322Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66a9e4fbd70f2d3102e60"
+  },
+  "date": {
+    "$date": "2026-04-04T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:31:42.334Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:31:42.334Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66a9e4fbd70f2d3102e62"
+  },
+  "date": {
+    "$date": "2026-04-05T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "Holiday Menu",
+  "holiday": true,
+  "createdAt": {
+    "$date": "2026-03-27T11:31:42.350Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:31:42.350Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66a9e4fbd70f2d3102e64"
+  },
+  "date": {
+    "$date": "2026-04-06T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:31:42.361Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:31:42.361Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66a9e4fbd70f2d3102e66"
+  },
+  "date": {
+    "$date": "2026-04-07T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:31:42.371Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:31:42.371Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66a9e4fbd70f2d3102e68"
+  },
+  "date": {
+    "$date": "2026-04-08T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:31:42.380Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:31:42.380Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66ea22a7de2dee2605041"
+  },
+  "date": {
+    "$date": "2026-03-26T22:00:00.000Z"
+  },
+  "breakfast": "Injera with Shiro, Scrambled Eggs, Fresh Fruit, Coffee/Tea",
+  "lunch": "Injera with Doro Wat, Salad, Yogurt, Orange Juice",
+  "dinner": "Injera with Tibs, Vegetables, Bread, Tea",
+  "specialNotes": "Daily menu with fresh ingredients",
+  "holiday": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:48:50.151Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:48:50.151Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc961947a35c0c62f0c3f7"
+  },
+  "date": {
+    "$date": "2026-04-01T21:59:59.999Z"
+  },
+  "breakfast": {
+    "main": "ቸቸብሳ",
+    "side": "ወተት",
+    "beverage": "ሻይ",
+    "calories": 350,
+    "vegetarian": false,
+    "vegan": false,
+    "halal": true,
+    "allergens": [
+      "gluten"
+    ]
+  },
+  "lunch": {
+    "main": "ሩዝ ከበርቤ",
+    "side": "ወተት",
+    "beverage": "ውሃ",
+    "calories": 550,
+    "vegetarian": true,
+    "vegan": false,
+    "halal": true,
+    "allergens": [
+      "gluten"
+    ]
+  },
+  "dinner": {
+    "main": "ፓስታ ከሶስ",
+    "side": "ሰለጠም",
+    "beverage": "ጁስ",
+    "calories": 650,
+    "vegetarian": false,
+    "vegan": false,
+    "halal": true,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ]
+  },
+  "status": "published",
+  "isSpecialDay": false,
+  "prices": {
+    "student": 0,
+    "staff": 25,
+    "guest": 50
+  },
+  "availableServings": {
+    "breakfast": 500,
+    "lunch": 500,
+    "dinner": 500
+  },
+  "createdBy": {
+    "$oid": "69b676e7ddc76436d82ea749"
+  },
+  "createdAt": {
+    "$date": "2026-04-01T03:50:49.425Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:50:49.425Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc961947a35c0c62f0c3fa"
+  },
+  "date": {
+    "$date": "2026-04-02T21:59:59.999Z"
+  },
+  "breakfast": {
+    "main": "ፈንጣጣ",
+    "side": "ምርሳ",
+    "beverage": "ማልት",
+    "calories": 400,
+    "vegetarian": true,
+    "vegan": false,
+    "halal": true,
+    "allergens": [
+      "eggs",
+      "dairy"
+    ]
+  },
+  "lunch": {
+    "main": "ዶሮ ወት",
+    "side": "ሰለጠም",
+    "beverage": "ውሃ",
+    "calories": 600,
+    "vegetarian": false,
+    "vegan": false,
+    "halal": true,
+    "allergens": []
+  },
+  "dinner": {
+    "main": "ምሽላ",
+    "side": "እንቁላል",
+    "beverage": "ጁስ",
+    "calories": 500,
+    "vegetarian": false,
+    "vegan": false,
+    "halal": true,
+    "allergens": [
+      "eggs"
+    ]
+  },
+  "status": "published",
+  "isSpecialDay": false,
+  "prices": {
+    "student": 0,
+    "staff": 25,
+    "guest": 50
+  },
+  "availableServings": {
+    "breakfast": 500,
+    "lunch": 500,
+    "dinner": 500
+  },
+  "createdBy": {
+    "$oid": "69b676e7ddc76436d82ea749"
+  },
+  "createdAt": {
+    "$date": "2026-04-01T03:50:49.552Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:50:49.552Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc9c460752284d568348d9"
+  },
+  "date": {
+    "$date": "2026-03-31T22:00:00.000Z"
+  },
+  "__v": 0,
+  "availableServings": {
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0
+  },
+  "breakfast": "ቸቸብሳ + ወተት",
+  "createdAt": {
+    "$date": "2026-04-01T04:17:10.204Z"
+  },
+  "dinner": "ፓስታ + ሶስ",
+  "isSpecialDay": false,
+  "lunch": "ሩዝ + ዎት",
+  "prices": {
+    "guest": 0,
+    "staff": 0,
+    "student": 0
+  },
+  "status": "draft",
+  "updatedAt": {
+    "$date": "2026-04-01T15:20:40.833Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69ce13922a88ea2a5787d307"
+  },
+  "date": {
+    "$date": "2026-04-01T22:00:00.000Z"
+  },
+  "__v": 0,
+  "availableServings": {
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0
+  },
+  "breakfast": {
+    "main": "ቸቸብሳ + ወተት"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T06:58:26.653Z"
+  },
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "dinner": {
+    "main": "ፓስታ + ሶስ"
+  },
+  "isSpecialDay": false,
+  "lastModifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "lunch": {
+    "main": "ሩዝ + ዎት"
+  },
+  "prices": {
+    "guest": 0,
+    "staff": 0,
+    "student": 0
+  },
+  "status": "published",
+  "updatedAt": {
+    "$date": "2026-04-02T16:04:11.226Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69ea20bfe2fa1cfa66c401a5"
+  },
+  "date": {
+    "$date": "2026-04-22T22:00:00.000Z"
+  },
+  "__v": 0,
+  "availableServings": {
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0
+  },
+  "breakfast": {
+    "main": "ቸቸብሳ + ወተት"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T13:38:07.588Z"
+  },
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "dinner": {
+    "main": "ፓስታ + ሶስ"
+  },
+  "isSpecialDay": false,
+  "lastModifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "lunch": {
+    "main": "ሩዝ + ዎት"
+  },
+  "prices": {
+    "guest": 0,
+    "staff": 0,
+    "student": 0
+  },
+  "status": "published",
+  "updatedAt": {
+    "$date": "2026-04-23T13:38:07.588Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69ec30b5d393454ace812064"
+  },
+  "date": {
+    "$date": "2026-04-24T22:00:00.000Z"
+  },
+  "__v": 0,
+  "availableServings": {
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0
+  },
+  "breakfast": {
+    "main": "ቸቸብሳ + ወተት"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T03:10:44.976Z"
+  },
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "dinner": {
+    "main": "ፓስታ + ሶስ"
+  },
+  "isSpecialDay": false,
+  "lastModifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "lunch": {
+    "main": "ሩዝ + ዎት"
+  },
+  "prices": {
+    "guest": 0,
+    "staff": 0,
+    "student": 0
+  },
+  "status": "published",
+  "updatedAt": {
+    "$date": "2026-04-25T03:10:44.976Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69f02cf9c079b09f4eddf59c"
+  },
+  "date": {
+    "$date": "2026-04-27T22:00:00.000Z"
+  },
+  "__v": 0,
+  "availableServings": {
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0
+  },
+  "breakfast": {
+    "main": "ቸቸብሳ + ወተት"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:43:53.142Z"
+  },
+  "createdBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "dinner": {
+    "main": "ፓስታ + ሶስ"
+  },
+  "isSpecialDay": false,
+  "lastModifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabdb"
+  },
+  "lunch": {
+    "main": "ሩዝ + ዎት"
+  },
+  "prices": {
+    "guest": 0,
+    "staff": 0,
+    "student": 0
+  },
+  "status": "published",
+  "updatedAt": {
+    "$date": "2026-04-28T03:43:53.142Z"
+  }
+}]

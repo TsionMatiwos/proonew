@@ -52,6 +52,16 @@ const translations = {
       received: "Received",
       notReceived: "Not received",
       viewFullDetails: "View Full Details"
+    },
+    biometrics: {
+      title: "Biometric Registration",
+      face: "Register Face",
+      fingerprint: "Register Fingerprint",
+      description: "Register your biometric data for quick and secure cafe access.",
+      statusTitle: "Your Biometric Status",
+      faceRegistered: "Face Recognition: Registered",
+      fingerprintNotRegistered: "Fingerprint (ZK): Not Registered",
+      registerNow: "Register Now"
     }
   },
   am: {
@@ -102,6 +112,16 @@ const translations = {
       received: "ተቀብለዋል",
       notReceived: "አልተቀበለም",
       viewFullDetails: "ሙሉ ዝርዝር ማየት"
+    },
+    biometrics: {
+      title: "የባዮሜትሪክ ምዝገባ",
+      face: "ፊት ምዝገባ",
+      fingerprint: "አሳቢ ምዝገባ",
+      description: "ለፈጣን እና ደህና የካፌ መግቢያ የባዮሜትሪክ ዳታዎን ይመዝግቡ።",
+      statusTitle: "የእርስዎ ባዮሜትሪክ ሁኔታ",
+      faceRegistered: "የፊት ተመሳሳይነት: ተመዝግቧል",
+      fingerprintNotRegistered: "የጣት አሻራ (ZK): አልተመዘገበም",
+      registerNow: "አሁን ይመዝገቡ"
     }
   }
 };

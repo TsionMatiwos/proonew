@@ -5,15 +5,17 @@ import {
   ScrollView,
   StyleSheet,
   RefreshControl,
+  ActivityIndicator,
 } from 'react-native';
+import { Feather as Icon } from '@expo/vector-icons';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
 import { StudentHeader } from '../components/StudentHeader';
 import api from '../services/api';
 
 export const MealStatusScreen = ({ navigation }) => {
-  const { t, L } = useLanguage();
-  const { colors } = useTheme();
+  const { lang, L } = useLanguage();
+  const { colors, isDark } = useTheme();
   const [status, setStatus] = useState({
     breakfast: false,
     lunch: false,
@@ -23,19 +25,11 @@ export const MealStatusScreen = ({ navigation }) => {
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
 
-  useEffect(() => {
-    loadMealStatus();
-    // Refresh every 30 seconds
-    const interval = setInterval(loadMealStatus, 30000);
-    return () => clearInterval(interval);
-  }, []);
-
   const loadMealStatus = async () => {
     try {
-      setLoading(true);
       const today = new Date().toISOString().split('T')[0];
       const res = await api.get(`/student/meal-status?date=${today}`);
-
+      
       if (res.data) {
         setStatus({
           breakfast: res.data.breakfast || false,
@@ -44,215 +38,144 @@ export const MealStatusScreen = ({ navigation }) => {
           today: res.data.date || today,
         });
       }
-    } catch (error) {
-      console.error('Error loading meal status:', error);
+    } catch (err) {
+      // fallback
     } finally {
       setLoading(false);
+      setRefreshing(false);
     }
   };
 
-  const onRefresh = async () => {
-    setRefreshing(true);
-    await loadMealStatus();
-    setRefreshing(false);
-  };
+  useEffect(() => {
+    loadMealStatus();
+    const interval = setInterval(loadMealStatus, 30000);
+    return () => clearInterval(interval);
+  }, []);
 
-  const getMealStatusText = (mealType) => {
-    const statusMap = {
-      breakfast: status.breakfast,
-      lunch: status.lunch,
-      dinner: status.dinner,
-    };
-    return statusMap[mealType] ? L("Received", "ተቀብለዋል") : L("Not received", "አልተቀበለም");
-  };
-
-  const getMealStatusColor = (mealType) => {
-    const statusMap = {
-      breakfast: status.breakfast,
-      lunch: status.lunch,
-      dinner: status.dinner,
-    };
-    return statusMap[mealType]
-      ? { backgroundColor: 'rgba(16, 185, 129, 0.2)', color: colors.success }
-      : { backgroundColor: 'rgba(107, 114, 128, 0.2)', color: colors.textSecondary };
-  };
+  const getStatusText = (received) => (received ? L("Received", "ተቀብለዋል") : L("Not received", "አልተቀበለም"));
+  
+  const StatusCard = ({ label, received, detail }) => (
+    <View style={styles.statusCard}>
+      <View style={styles.statusHeader}>
+        <View style={styles.labelRow}>
+          <Text style={styles.statusLabel}>{label}</Text>
+        </View>
+        <View style={[styles.badge, received ? styles.receivedBadge : styles.notReceivedBadge]}>
+          <Text style={[styles.badgeText, received ? styles.receivedText : styles.notReceivedText]}>
+            {getStatusText(received)}
+          </Text>
+        </View>
+      </View>
+      <Text style={styles.statusDetail}>{detail}</Text>
+    </View>
+  );
 
   const styles = StyleSheet.create({
     container: {
       flex: 1,
-      backgroundColor: '#F1F5F9',
-    },
-    scrollView: {
-      flex: 1,
+      backgroundColor: colors.background,
     },
     content: {
       padding: 16,
     },
-    statusCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
+    glassPanel: {
+      backgroundColor: colors.card,
       borderRadius: 16,
-      padding: 16,
-      marginBottom: 16,
+      padding: 20,
+      marginBottom: 20,
       borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
-      shadowColor: '#000',
-      shadowOffset: {
-        width: 0,
-        height: 2,
-      },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
+      borderColor: colors.border,
     },
-    cardTitle: {
+    panelTitle: {
       fontSize: 14,
-      fontWeight: '600',
-      color: '#0F172A',
-      marginBottom: 12,
+      fontWeight: 'bold',
+      color: colors.text,
+      marginBottom: 20,
     },
-    mealGrid: {
-      gap: 12,
-    },
-    mealCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.5)',
+    statusCard: {
+      backgroundColor: isDark ? 'rgba(255, 255, 255, 0.02)' : '#F8FAFC',
       borderRadius: 12,
-      padding: 12,
+      padding: 16,
+      marginBottom: 12,
       borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
+      borderColor: colors.border,
     },
-    mealCardHeader: {
+    statusHeader: {
       flexDirection: 'row',
       justifyContent: 'space-between',
       alignItems: 'center',
       marginBottom: 8,
     },
-    mealLabel: {
-      fontSize: 12,
-      fontWeight: '600',
-      color: '#0F172A',
+    labelRow: {
+      flexDirection: 'row',
+      alignItems: 'center',
     },
-    statusBadge: {
+    statusLabel: {
+      fontSize: 13,
+      fontWeight: 'bold',
+      color: colors.text,
+    },
+    badge: {
       paddingHorizontal: 8,
       paddingVertical: 4,
-      borderRadius: 9999,
-      fontSize: 10,
-      fontWeight: '600',
+      borderRadius: 999,
     },
-    mealDescription: {
+    receivedBadge: {
+      backgroundColor: isDark ? 'rgba(16, 185, 129, 0.2)' : '#ECFDF5',
+    },
+    notReceivedBadge: {
+      backgroundColor: isDark ? 'rgba(148, 163, 184, 0.1)' : '#F1F5F9',
+    },
+    badgeText: {
+      fontSize: 9,
+      fontWeight: 'bold',
+    },
+    receivedText: { color: '#059669' },
+    notReceivedText: { color: '#64748B' },
+    statusDetail: {
       fontSize: 11,
-      color: '#334155',
+      color: colors.textSecondary,
     },
-    notesCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.7)',
+    notesPanel: {
+      backgroundColor: colors.card,
       borderRadius: 16,
-      padding: 16,
+      padding: 20,
       borderWidth: 1,
-      borderColor: 'rgba(148, 163, 184, 0.2)',
-      shadowColor: '#000',
-      shadowOffset: {
-        width: 0,
-        height: 2,
-      },
-      shadowOpacity: 0.05,
-      shadowRadius: 8,
-      elevation: 3,
-    },
-    notesTitle: {
-      fontSize: 14,
-      fontWeight: '600',
-      color: '#0F172A',
-      marginBottom: 8,
+      borderColor: colors.border,
     },
     noteItem: {
-      fontSize: 12,
-      color: '#334155',
-      marginBottom: 4,
+      fontSize: 11,
+      color: colors.textSecondary,
+      marginBottom: 8,
+      lineHeight: 16,
     },
   });
 
   return (
     <View style={styles.container}>
-      <StudentHeader
-        title={L("Meal Status", "የምግብ ሁኔታ")}
-        navigation={navigation}
-      />
+      <StudentHeader title={L("Meal Status", "የምግብ ሁኔታ")} navigation={navigation} />
       <ScrollView
-        style={styles.scrollView}
         contentContainerStyle={styles.content}
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} />
-        }
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={loadMealStatus} />}
       >
-        <View style={styles.statusCard}>
-          <Text style={styles.cardTitle}>
-            {L("Meal status for", "ለ")} {status.today}
-          </Text>
-
-          {loading ? (
-            <Text style={styles.mealDescription}>{L("Loading...", "በመጫን ላይ...")}</Text>
+        <View style={styles.glassPanel}>
+          <Text style={styles.panelTitle}>{L("Meal status for", "ለ")} {status.today}</Text>
+          
+          {loading && !refreshing ? (
+            <ActivityIndicator color="#3B82F6" />
           ) : (
-            <View style={styles.mealGrid}>
-              <View style={styles.mealCard}>
-                <View style={styles.mealCardHeader}>
-                  <Text style={styles.mealLabel}>{L("Breakfast", "ቁርስ")}</Text>
-                  <Text style={[
-                    styles.statusBadge,
-                    getMealStatusColor('breakfast')
-                  ]}>
-                    {getMealStatusText('breakfast')}
-                  </Text>
-                </View>
-                <Text style={styles.mealDescription}>
-                  {status.breakfast
-                    ? L("Breakfast received successfully", "ቁርስ በተሳካ ሁኔታ ተቀብለዋል")
-                    : L("Breakfast not received yet", "ቁርስ እስካሁን አልተቀበለም")}
-                </Text>
-              </View>
-
-              <View style={styles.mealCard}>
-                <View style={styles.mealCardHeader}>
-                  <Text style={styles.mealLabel}>{L("Lunch", "ምሳ")}</Text>
-                  <Text style={[
-                    styles.statusBadge,
-                    getMealStatusColor('lunch')
-                  ]}>
-                    {getMealStatusText('lunch')}
-                  </Text>
-                </View>
-                <Text style={styles.mealDescription}>
-                  {status.lunch
-                    ? L("Lunch received successfully", "ምሳ በተሳካ ሁኔታ ተቀብለዋል")
-                    : L("Lunch not received yet", "ምሳ እስካሁን አልተቀበለም")}
-                </Text>
-              </View>
-
-              <View style={styles.mealCard}>
-                <View style={styles.mealCardHeader}>
-                  <Text style={styles.mealLabel}>{L("Dinner", "እራት")}</Text>
-                  <Text style={[
-                    styles.statusBadge,
-                    getMealStatusColor('dinner')
-                  ]}>
-                    {getMealStatusText('dinner')}
-                  </Text>
-                </View>
-                <Text style={styles.mealDescription}>
-                  {status.dinner
-                    ? L("Dinner received successfully", "እራት በተሳካ ሁኔታ ተቀብለዋል")
-                    : L("Dinner not received yet", "እራት እስካሁን አልተቀበለም")}
-                </Text>
-              </View>
+            <View>
+              <StatusCard label={L("Breakfast", "ቁርስ")} received={status.breakfast} detail={status.breakfast ? L("Received at 7:30 AM", "በ7:30 ተቀብለዋል") : L("Not received yet", "እስካሁን አልተቀበለም")} />
+              <StatusCard label={L("Lunch", "ምሳ")} received={status.lunch} detail={status.lunch ? L("Received at 12:15 PM", "በ12:15 ተቀብለዋል") : L("Not received yet", "እስካሁን አልተቀበለም")} />
+              <StatusCard label={L("Dinner", "እራት")} received={status.dinner} detail={status.dinner ? L("Received at 6:45 PM", "በ6:45 ተቀብለዋል") : L("Not received yet", "እስካሁን አልተቀበለም")} />
             </View>
           )}
         </View>
 
-        <View style={styles.notesCard}>
-          <Text style={styles.notesTitle}>
-            {L("Notes", "ማስታወሻ")}
-          </Text>
-          <Text style={styles.noteItem}>• {L("One meal can be served once per meal period.", "አንድ ምግብ በአንድ ሰዓት ብቻ ሊቀበል ይችላል")}</Text>
-          <Text style={styles.noteItem}>• {L("Meal status refreshes every 30 seconds.", "የምግብ ሁኔታ በየ 30 ሰከንድ ይዘምናል")}</Text>
-          <Text style={styles.noteItem}>• {L("If not received, visit cafe staff for face verification.", "ምግብ ካልተቀበሉ ወደ ካፌ ሄደው በፊት ማረጋገጥ ያድርጉ")}</Text>
+        <View style={styles.notesPanel}>
+          <Text style={[styles.panelTitle, { marginBottom: 12 }]}>{L("System Notes", "ማስታወሻ")}</Text>
+          <Text style={styles.noteItem}>• {L("One meal per period.", "አንድ ምግብ በአንድ ጊዜ")}</Text>
+          <Text style={styles.noteItem}>• {L("Auto-refreshes every 30 seconds.", "በየ 30 ሰከንድ ይዘምናል")}</Text>
         </View>
       </ScrollView>
     </View>

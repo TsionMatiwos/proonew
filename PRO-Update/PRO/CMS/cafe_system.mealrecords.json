@@ -1,0 +1,3323 @@
+[{
+  "_id": {
+    "$oid": "69c66ae7c21906b97d2337ac"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-27T11:32:55.256Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T11:32:55.260Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-27T11:32:55.256Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:32:55.305Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:32:55.305Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66ae7c21906b97d2337b0"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-26T11:32:55.383Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T11:32:55.383Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-26T11:32:55.383Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:32:55.390Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:32:55.390Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c66ae7c21906b97d2337b2"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-25T11:32:55.397Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "qr",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T11:32:55.397Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-25T11:32:55.397Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T11:32:55.402Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T11:32:55.402Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8cb"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-27T12:03:44.793Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.796Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-27T12:03:44.793Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.806Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.806Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8cd"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-27T12:03:44.793Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.813Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-27T12:03:44.793Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.815Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.815Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8cf"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-27T12:03:44.793Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "qr",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.817Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-27T12:03:44.793Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.818Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.818Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8d1"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-26T12:03:44.821Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "qr",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.821Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-26T12:03:44.821Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.822Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.822Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8d3"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-26T12:03:44.821Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.824Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-26T12:03:44.821Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.825Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.825Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8d5"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-26T12:03:44.821Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.827Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-26T12:03:44.821Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.828Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.828Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8d7"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-25T12:03:44.832Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "special",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.832Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-25T12:03:44.832Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.833Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.833Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8d9"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-25T12:03:44.832Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "special",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.835Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-25T12:03:44.832Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.836Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.836Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8db"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-25T12:03:44.832Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.839Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-25T12:03:44.832Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.841Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.841Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8dd"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-24T12:03:44.843Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "qr",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.843Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-24T12:03:44.843Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.844Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.844Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8df"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-24T12:03:44.843Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.847Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-24T12:03:44.843Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.848Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.848Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8e1"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-24T12:03:44.843Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.850Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-24T12:03:44.843Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.850Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.850Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8e3"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-23T12:03:44.852Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.852Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-23T12:03:44.852Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.853Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.853Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8e5"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-23T12:03:44.852Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "qr",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.855Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-23T12:03:44.852Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.856Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.856Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8e7"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-22T12:03:44.858Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "special",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.858Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-22T12:03:44.858Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.859Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.859Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8e9"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-22T12:03:44.858Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "special",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.861Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-22T12:03:44.858Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.862Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8eb"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-22T12:03:44.858Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "qr",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.865Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-22T12:03:44.858Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.865Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.865Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8ed"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-21T12:03:44.867Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.867Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-21T12:03:44.867Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.867Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.867Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c67220c407dd4b039be8ef"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-21T12:03:44.867Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "manual",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-03-27T12:03:44.869Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-21T12:03:44.867Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-03-27T12:03:44.870Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-27T12:03:44.870Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc9641148d62a2ab4b75a7"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-04-01T03:51:29.259Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-01T03:51:29.505Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-01T05:30:00.000Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-04-01T03:51:29.525Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:51:29.525Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc9641148d62a2ab4b75aa"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-04-01T03:51:29.263Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-01T03:51:29.568Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-01T10:30:00.000Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-04-01T03:51:29.572Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:51:29.572Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc9641148d62a2ab4b75ad"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-31T03:51:29.263Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-01T03:51:29.582Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-31T05:30:00.000Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-04-01T03:51:29.584Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:51:29.584Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc9641148d62a2ab4b75b0"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-31T03:51:29.263Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-01T03:51:29.591Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-31T10:30:00.000Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-04-01T03:51:29.593Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:51:29.593Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cc9641148d62a2ab4b75b3"
+  },
+  "studentId": {
+    "$oid": "69b676e8ddc76436d82ea74d"
+  },
+  "date": {
+    "$date": "2026-03-31T03:51:29.263Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69b676e8ddc76436d82ea74b"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-01T03:51:29.601Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-03-31T16:30:00.000Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "createdAt": {
+    "$date": "2026-04-01T03:51:29.603Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-01T03:51:29.603Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce1508d76caf92ccdfa975"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-01T22:00:00.000Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-02T07:04:40.277Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-02T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T07:04:40.278Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T07:04:40.278Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce150ed76caf92ccdfa97e"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-01T22:00:00.000Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-02T07:04:46.453Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-02T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T07:04:46.455Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T07:04:46.455Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce1514d76caf92ccdfa987"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-01T22:00:00.000Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-02T07:04:52.451Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-02T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T07:04:52.456Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T07:04:52.456Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce1a3a8fd1699911d14586"
+  },
+  "studentId": {
+    "$oid": "69cd37afb030f58dbe3a1d78"
+  },
+  "date": {
+    "$date": "2026-04-01T22:00:00.000Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-02T07:26:50.729Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-02T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T07:26:50.730Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T07:26:50.730Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce1a408fd1699911d14593"
+  },
+  "studentId": {
+    "$oid": "69cd37afb030f58dbe3a1d78"
+  },
+  "date": {
+    "$date": "2026-04-01T22:00:00.000Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-02T07:26:56.953Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-02T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T07:26:56.955Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T07:26:56.955Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ce1a478fd1699911d145a0"
+  },
+  "studentId": {
+    "$oid": "69cd37afb030f58dbe3a1d78"
+  },
+  "date": {
+    "$date": "2026-04-01T22:00:00.000Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-02T07:27:03.297Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-02T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-02T07:27:03.298Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-02T07:27:03.298Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69cf5b76ecc86a4cace2ea7d"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-02T22:00:00.000Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-03T06:17:26.224Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-03T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-03T06:17:26.244Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-03T06:17:26.244Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d5530699349b7c97914028"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-06T22:00:00.000Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-07T18:55:02.907Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-07T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-07T18:55:02.971Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T18:55:02.971Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d5530c99349b7c97914033"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-06T22:00:00.000Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-07T18:55:08.071Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-07T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-07T18:55:08.078Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T18:55:08.078Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d5531599349b7c9791403a"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-06T22:00:00.000Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-07T18:55:17.807Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-07T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-07T18:55:17.811Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T18:55:17.811Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ea1c57e8b71f541a1f6c63"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-23T13:19:19.789Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-23T13:19:19.790Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-23T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T13:19:19.835Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-23T13:19:19.835Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ea1c6ae8b71f541a1f6c6c"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-23T13:19:38.950Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-23T13:19:38.950Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-23T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T13:19:38.958Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-23T13:19:38.958Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ea1c76e8b71f541a1f6c75"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-23T13:19:50.037Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-23T13:19:50.037Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-23T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T13:19:50.050Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-23T13:19:50.050Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ea1fd8e8b71f541a1f6cf4"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-23T13:34:16.844Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-23T13:34:16.845Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-23T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T13:34:16.849Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-23T13:34:16.849Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ea5b9f7f6f1d89d2976372"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-23T17:49:19.007Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-23T17:49:19.007Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-23T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-23T17:49:19.024Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-23T17:49:19.024Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb82769622d71261aedaf1"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:47:18.166Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:47:18.173Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:47:18.215Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:47:18.215Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb82949622d71261aedafa"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:47:48.648Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:47:48.648Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:47:48.654Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:47:48.654Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb84ba9622d71261aedc3b"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:56:58.740Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:56:58.740Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:56:58.759Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:56:58.759Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb84c89622d71261aedc44"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:57:12.292Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:57:12.292Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:57:12.330Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:57:12.330Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb850c9622d71261aedc71"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:58:20.504Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:58:20.505Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:58:20.524Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:58:20.524Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb85249622d71261aedc82"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:58:44.884Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:58:44.884Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:58:44.903Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:58:44.903Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb85449622d71261aedcab"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:59:16.866Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:59:16.866Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:59:16.902Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:59:16.902Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69eb85519622d71261aedcb4"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-24T14:59:29.721Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-24T14:59:29.722Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-24T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-24T14:59:29.724Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-24T14:59:29.724Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec7633235b196181c127a1"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T08:07:15.768Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T08:07:15.768Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T08:07:15.790Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T08:07:15.790Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec763e235b196181c127aa"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T08:07:26.288Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T08:07:26.288Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T08:07:26.294Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T08:07:26.294Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec7645235b196181c127b3"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T08:07:33.564Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T08:07:33.564Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T08:07:33.589Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T08:07:33.589Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec764c235b196181c127bc"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T08:07:40.474Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T08:07:40.474Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T08:07:40.476Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T08:07:40.476Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec7652235b196181c127c5"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T08:07:46.137Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T08:07:46.138Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T08:07:46.154Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T08:07:46.154Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ec7658235b196181c127ce"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T08:07:52.070Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T08:07:52.071Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T08:07:52.078Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T08:07:52.078Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb115cf84e946b9201697"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:18:29.615Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:18:29.615Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:18:29.624Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:18:29.624Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb346922cdf632a0b4323"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-25T12:27:50.276Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:27:50.277Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:27:50.293Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:27:50.293Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb352922cdf632a0b432c"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:28:02.425Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:28:02.425Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:28:02.430Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:28:02.430Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb359922cdf632a0b4335"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:28:09.826Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:28:09.826Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:28:09.832Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:28:09.832Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb360922cdf632a0b433e"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:28:16.413Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:28:16.413Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:28:16.416Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:28:16.416Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb8c91e4186b396b1da33"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-25T12:51:21.912Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:51:21.920Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:51:22.031Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:51:22.031Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb8d41e4186b396b1da3c"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:51:32.192Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:51:32.192Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:51:32.204Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:51:32.204Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb93e1e4186b396b1da82"
+  },
+  "studentId": {
+    "$oid": "69ecb9111e4186b396b1da59"
+  },
+  "date": {
+    "$date": "2026-04-25T12:53:18.758Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:53:18.758Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:53:18.762Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:53:18.762Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9471e4186b396b1da8b"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:53:27.922Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:53:27.923Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:53:27.934Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:53:27.934Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb94e1e4186b396b1da94"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:53:34.028Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:53:34.028Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:53:34.029Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:53:34.029Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9771e4186b396b1dab5"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:54:15.316Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:54:15.316Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:54:15.319Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:54:15.319Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9821e4186b396b1dabe"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-25T12:54:26.418Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:54:26.418Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:54:26.420Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:54:26.420Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb98b1e4186b396b1dac7"
+  },
+  "studentId": {
+    "$oid": "69ecb9111e4186b396b1da59"
+  },
+  "date": {
+    "$date": "2026-04-25T12:54:35.584Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:54:35.584Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:54:35.590Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:54:35.590Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9961e4186b396b1dad0"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:54:46.179Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:54:46.179Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:54:46.183Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:54:46.183Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9a11e4186b396b1dad9"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:54:57.106Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:54:57.106Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:54:57.155Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:54:57.155Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9b61e4186b396b1dae2"
+  },
+  "studentId": {
+    "$oid": "69ecb9111e4186b396b1da59"
+  },
+  "date": {
+    "$date": "2026-04-25T12:55:18.613Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:55:18.613Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:55:18.617Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:55:18.617Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9cb1e4186b396b1daeb"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:55:39.542Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:55:39.542Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:55:39.545Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:55:39.545Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecb9fc1e4186b396b1db1e"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-25T12:56:28.130Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:56:28.130Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:56:28.134Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:56:28.134Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecba0a1e4186b396b1db27"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:56:42.157Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:56:42.158Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:56:42.164Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:56:42.164Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecba161e4186b396b1db30"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-25T12:56:54.938Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:56:54.938Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:56:54.942Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:56:54.942Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ecbabc1e4186b396b1db39"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-25T12:59:40.460Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-25T12:59:40.460Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-25T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-25T12:59:40.461Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-25T12:59:40.461Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f014e8c2c8263fab811211"
+  },
+  "studentId": {
+    "$oid": "69ce5b5a612ae9e9d7f917d5"
+  },
+  "date": {
+    "$date": "2026-04-28T02:01:12.579Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T02:01:12.580Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:01:12.601Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:01:12.601Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f014fac2c8263fab81121a"
+  },
+  "studentId": {
+    "$oid": "69ce5b5b612ae9e9d7f917db"
+  },
+  "date": {
+    "$date": "2026-04-28T02:01:30.430Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T02:01:30.430Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:01:30.450Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:01:30.450Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f01502c2c8263fab811223"
+  },
+  "studentId": {
+    "$oid": "69ce5b5b612ae9e9d7f917db"
+  },
+  "date": {
+    "$date": "2026-04-28T02:01:38.537Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T02:01:38.537Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:01:38.548Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:01:38.548Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f01509c2c8263fab81122c"
+  },
+  "studentId": {
+    "$oid": "69ce5b5b612ae9e9d7f917de"
+  },
+  "date": {
+    "$date": "2026-04-28T02:01:45.773Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T02:01:45.773Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:01:45.781Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:01:45.781Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f01522c2c8263fab811237"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-28T02:02:10.333Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T02:02:10.334Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:02:10.351Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:02:10.351Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f01529c2c8263fab811240"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-28T02:02:17.556Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T02:02:17.556Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:02:17.563Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:02:17.563Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f01751457d7d2cb4d2e488"
+  },
+  "studentId": {
+    "$oid": "69ec2f91875783ed4abd07b0"
+  },
+  "date": {
+    "$date": "2026-04-28T02:11:29.009Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T02:11:29.010Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:11:29.030Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:11:29.030Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f018a7457d7d2cb4d2e4ba"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-27T22:00:00.000Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-28T02:17:11.441Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-28T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:17:11.444Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:17:11.444Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f018af457d7d2cb4d2e4c1"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-27T22:00:00.000Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-28T02:17:19.346Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:17:19.354Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:17:19.354Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f018b5457d7d2cb4d2e4cc"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-27T22:00:00.000Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-04-28T02:17:25.093Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-04-28T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T02:17:25.096Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T02:17:25.096Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d3eb0d33aa6b1bb1bd1"
+  },
+  "studentId": {
+    "$oid": "69ce5b5a612ae9e9d7f917d2"
+  },
+  "date": {
+    "$date": "2026-04-28T03:45:02.578Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:45:02.578Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:45:02.606Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:45:02.606Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d47b0d33aa6b1bb1bda"
+  },
+  "studentId": {
+    "$oid": "69ce5b5a612ae9e9d7f917d5"
+  },
+  "date": {
+    "$date": "2026-04-28T03:45:11.242Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:45:11.243Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:45:11.249Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:45:11.249Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d50b0d33aa6b1bb1be3"
+  },
+  "studentId": {
+    "$oid": "69ce5b5b612ae9e9d7f917d8"
+  },
+  "date": {
+    "$date": "2026-04-28T03:45:20.548Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:45:20.549Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:45:20.556Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:45:20.556Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d5ab0d33aa6b1bb1bec"
+  },
+  "studentId": {
+    "$oid": "69ce5b5b612ae9e9d7f917d8"
+  },
+  "date": {
+    "$date": "2026-04-28T03:45:30.037Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:45:30.037Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:45:30.040Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:45:30.040Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d61b0d33aa6b1bb1bf5"
+  },
+  "studentId": {
+    "$oid": "69ce5b5b612ae9e9d7f917db"
+  },
+  "date": {
+    "$date": "2026-04-28T03:45:37.051Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:45:37.051Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:45:37.064Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:45:37.064Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d6ab0d33aa6b1bb1bfe"
+  },
+  "studentId": {
+    "$oid": "69ce5b5b612ae9e9d7f917de"
+  },
+  "date": {
+    "$date": "2026-04-28T03:45:46.630Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:45:46.630Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:45:46.656Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:45:46.656Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d7bb0d33aa6b1bb1c09"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-28T03:46:03.646Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:46:03.646Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:46:03.659Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:46:03.659Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d81b0d33aa6b1bb1c12"
+  },
+  "studentId": {
+    "$oid": "69ea1f49e8b71f541a1f6cb6"
+  },
+  "date": {
+    "$date": "2026-04-28T03:46:09.044Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:46:09.044Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:46:09.045Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:46:09.045Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d86b0d33aa6b1bb1c1b"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-28T03:46:14.367Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:46:14.367Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:46:14.374Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:46:14.374Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02d8bb0d33aa6b1bb1c24"
+  },
+  "studentId": {
+    "$oid": "69ea59c67f6f1d89d2976316"
+  },
+  "date": {
+    "$date": "2026-04-28T03:46:19.942Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:46:19.942Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:46:19.944Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:46:19.944Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02da2b0d33aa6b1bb1c2f"
+  },
+  "studentId": {
+    "$oid": "69ec2f91875783ed4abd07ac"
+  },
+  "date": {
+    "$date": "2026-04-28T03:46:42.449Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:46:42.449Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:46:42.454Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:46:42.454Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f02daab0d33aa6b1bb1c38"
+  },
+  "studentId": {
+    "$oid": "69ec2f91875783ed4abd07ad"
+  },
+  "date": {
+    "$date": "2026-04-28T03:46:50.513Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": "69cc959cfb2a5a90ab3aabe3",
+  "servedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "fingerprint",
+  "status": "verified",
+  "verificationTime": {
+    "$date": "2026-04-28T03:46:50.513Z"
+  },
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "expectedMealTime": {
+    "$date": "2026-04-28T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-04-28T03:46:50.517Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-28T03:46:50.517Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a01bff346311cd6ba0809cc"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-05-10T22:00:00.000Z"
+  },
+  "mealType": "Breakfast",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-05-11T11:39:31.715Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-05-11T05:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-05-11T11:39:31.731Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T11:39:31.731Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a01c29539b5968bb1cc33cc"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-05-10T22:00:00.000Z"
+  },
+  "mealType": "Lunch",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-05-11T11:50:45.276Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-05-11T10:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-05-11T11:50:45.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T11:50:45.283Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a01c29b39b5968bb1cc33d9"
+  },
+  "studentId": {
+    "$oid": "69cc959cfb2a5a90ab3aabe6"
+  },
+  "date": {
+    "$date": "2026-05-10T22:00:00.000Z"
+  },
+  "mealType": "Dinner",
+  "verifiedBy": {
+    "$oid": "69cc959cfb2a5a90ab3aabe3"
+  },
+  "verificationMethod": "face",
+  "status": "verified",
+  "servingLocation": "main_cafe",
+  "isSpecialMeal": false,
+  "verificationTime": {
+    "$date": "2026-05-11T11:50:51.595Z"
+  },
+  "expectedMealTime": {
+    "$date": "2026-05-11T16:30:00.000Z"
+  },
+  "createdAt": {
+    "$date": "2026-05-11T11:50:51.600Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T11:50:51.600Z"
+  },
+  "__v": 0
+}]

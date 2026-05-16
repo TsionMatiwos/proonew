@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, ActivityIndicator, Platform } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import { Feather as Icon, MaterialIcons } from '@expo/vector-icons';
 import { createStackNavigator } from '@react-navigation/stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { useAuth } from '../context/AuthContext';
@@ -10,6 +10,11 @@ import { StudentDashboard } from '../screens/StudentDashboard';
 import { MealStatusScreen } from '../screens/MealStatusScreen';
 import { MenuScreen } from '../screens/MenuScreen';
 import { HistoryScreen } from '../screens/HistoryScreen';
+import { FaceRegisterScreen } from '../screens/FaceRegisterScreen';
+import { FingerprintRegisterScreen } from '../screens/FingerprintRegisterScreen';
+import { BiometricSessionScreen } from '../screens/BiometricSessionScreen';
+import { NotificationsScreen } from '../screens/NotificationsScreen';
+import { ProfileScreen } from '../screens/ProfileScreen';
 import { SimpleNavigator } from './SimpleNavigator';
 
 const Stack = createStackNavigator();
@@ -27,8 +32,8 @@ const StudentTabNavigator = () => {
           backgroundColor: 'rgba(255, 255, 255, 0.95)',
           borderTopColor: '#E2E8F0',
           borderTopWidth: 1,
-          height: 60,
-          paddingBottom: 8,
+          height: 65,
+          paddingBottom: 10,
           paddingTop: 8,
         },
         headerShown: false,
@@ -38,9 +43,9 @@ const StudentTabNavigator = () => {
         name="Dashboard"
         component={StudentDashboard}
         options={{
-          tabBarLabel: 'Dashboard',
+          tabBarLabel: 'Home',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="home" size={size} color={color} />
+            <Icon name="home" size={20} color={color} />
           ),
         }}
       />
@@ -48,19 +53,19 @@ const StudentTabNavigator = () => {
         name="MealStatus"
         component={MealStatusScreen}
         options={{
-          tabBarLabel: 'Meal Status',
+          tabBarLabel: 'Status',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="restaurant" size={size} color={color} />
+            <Icon name="coffee" size={20} color={color} />
           ),
         }}
       />
       <Tab.Screen
-        name="Menu"
-        component={MenuScreen}
+        name="FaceRegister"
+        component={FaceRegisterScreen}
         options={{
-          tabBarLabel: 'Menu',
+          tabBarLabel: 'Face',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="list" size={size} color={color} />
+            <Icon name="camera" size={20} color={color} />
           ),
         }}
       />
@@ -70,7 +75,17 @@ const StudentTabNavigator = () => {
         options={{
           tabBarLabel: 'History',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="time" size={size} color={color} />
+            <Icon name="clock" size={20} color={color} />
+          ),
+        }}
+      />
+      <Tab.Screen
+        name="Profile"
+        component={ProfileScreen}
+        options={{
+          tabBarLabel: 'Profile',
+          tabBarIcon: ({ color, size }) => (
+            <Icon name="user" size={20} color={color} />
           ),
         }}
       />
@@ -79,23 +94,12 @@ const StudentTabNavigator = () => {
 };
 
 export const AppNavigator = () => {
+  const { isAuthenticated, loading } = useAuth();
+
   // Use SimpleNavigator for web preview to avoid iframe navigation issues
   if (Platform.OS === 'web') {
     return <SimpleNavigator />;
   }
-
-  // Demo mode: Skip authentication, go directly to dashboard
-  return (
-    <Stack.Navigator screenOptions={{ headerShown: false }}>
-      <Stack.Screen name="Main" component={StudentTabNavigator} />
-    </Stack.Navigator>
-  );
-};
-
-// For production with authentication:
-/*
-export const AppNavigator = () => {
-  const { isAuthenticated, loading } = useAuth();
 
   if (loading) {
     return (
@@ -110,9 +114,13 @@ export const AppNavigator = () => {
       {!isAuthenticated ? (
         <Stack.Screen name="Login" component={LoginScreen} />
       ) : (
-        <Stack.Screen name="Main" component={StudentTabNavigator} />
+        <>
+          <Stack.Screen name="Main" component={StudentTabNavigator} />
+          <Stack.Screen name="FingerprintRegister" component={FingerprintRegisterScreen} />
+          <Stack.Screen name="BiometricSession" component={BiometricSessionScreen} />
+          <Stack.Screen name="Notifications" component={NotificationsScreen} />
+        </>
       )}
     </Stack.Navigator>
   );
 };
-*/

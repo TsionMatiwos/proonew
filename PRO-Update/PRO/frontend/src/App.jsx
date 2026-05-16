@@ -9,15 +9,24 @@ import { AdminReports } from "./pages/admin/AdminReports.jsx";
 import { AdminAnalytics } from "./pages/admin/AdminAnalytics.jsx";
 import { AdminUsers } from "./pages/admin/AdminUsers.jsx";
 import { AdminActivity } from "./pages/admin/AdminActivity.jsx";
+import { AdminImportStudents } from "./pages/admin/AdminImportStudents.jsx";
+import { AdminFingerprintStats } from "./pages/admin/AdminFingerprintStats.jsx";
+import { AdminNotifications } from "./pages/admin/AdminNotifications.jsx";
+import { StoreSupplies } from "./pages/shared/StoreSupplies.jsx";
 import { StaffDashboard } from "./pages/staff/StaffDashboard.jsx";
 import { StaffVerify } from "./pages/staff/StaffVerify.jsx";
+import StaffBiometricVerify from "./pages/staff/StaffBiometricVerify.jsx";
+import { StaffFingerprintVerify } from "./pages/staff/StaffFingerprintVerify.jsx";
 import { StaffRegisterSpecial } from "./pages/staff/StaffRegisterSpecial.jsx";
 import { StaffTodayServed } from "./pages/staff/StaffTodayServed.jsx";
+import { StaffNotifications } from "./pages/staff/StaffNotifications.jsx";
 import { StudentDashboard } from "./pages/student/StudentDashboard.jsx";
 import { StudentFaceRegister } from "./pages/student/StudentFaceRegister.jsx";
+import { StudentFingerprintRegister } from "./pages/student/StudentFingerprintRegister.jsx";
 import { StudentHistory } from "./pages/student/StudentHistory.jsx";
 import { StudentMenu } from "./pages/student/StudentMenu.jsx";
 import { StudentMealStatus } from "./pages/student/StudentMealStatus.jsx";
+import { StudentNotifications } from "./pages/student/StudentNotifications.jsx";
 import { useAuth } from "./context/AuthContext.jsx";
 
 const App = () => {
@@ -100,6 +109,38 @@ const App = () => {
           </ProtectedRoute>
         }
       />
+      <Route
+        path="/admin/import-students"
+        element={
+          <ProtectedRoute allowedRoles={["Admin"]}>
+            <AdminImportStudents />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/admin/fingerprint-stats"
+        element={
+          <ProtectedRoute allowedRoles={["Admin"]}>
+            <AdminFingerprintStats />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/admin/notifications"
+        element={
+          <ProtectedRoute allowedRoles={["Admin"]}>
+            <AdminNotifications />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/admin/store"
+        element={
+          <ProtectedRoute allowedRoles={["Admin"]}>
+            <StoreSupplies />
+          </ProtectedRoute>
+        }
+      />
 
       {/* Staff routes */}
       <Route
@@ -134,6 +175,38 @@ const App = () => {
           </ProtectedRoute>
         }
       />
+      <Route
+        path="/staff/fingerprint-verify"
+        element={
+          <ProtectedRoute allowedRoles={["CafeStaff"]}>
+            <StaffFingerprintVerify />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/staff/biometric-verify"
+        element={
+          <ProtectedRoute allowedRoles={["CafeStaff"]}>
+            <StaffBiometricVerify />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/staff/notifications"
+        element={
+          <ProtectedRoute allowedRoles={["CafeStaff"]}>
+            <StaffNotifications />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/staff/store"
+        element={
+          <ProtectedRoute allowedRoles={["CafeStaff"]}>
+            <StoreSupplies />
+          </ProtectedRoute>
+        }
+      />
 
       {/* Student routes */}
       <Route
@@ -149,6 +222,14 @@ const App = () => {
         element={
           <ProtectedRoute allowedRoles={["Student"]}>
             <StudentFaceRegister />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/student/fingerprint-register"
+        element={
+          <ProtectedRoute allowedRoles={["Student"]}>
+            <StudentFingerprintRegister />
           </ProtectedRoute>
         }
       />
@@ -173,6 +254,14 @@ const App = () => {
         element={
           <ProtectedRoute allowedRoles={["Student"]}>
             <StudentMealStatus />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/student/notifications"
+        element={
+          <ProtectedRoute allowedRoles={["Student"]}>
+            <StudentNotifications />
           </ProtectedRoute>
         }
       />

@@ -20,31 +20,42 @@ import {
   FiCamera,
   FiClock,
   FiCoffee,
-  FiCheckSquare
+  FiCheckSquare,
+  FiBell,
+  FiPackage
 } from "react-icons/fi";
+import { MdFingerprint, MdAnalytics } from "react-icons/md";
 
 const navByRole = {
   Admin: [
     { to: "/admin", labelKey: "nav.dashboard", icon: FiHome },
     { to: "/admin/students", labelKey: "nav.students", icon: FiUsers },
     { to: "/admin/users", labelKey: "nav.userManagement", icon: FiSettings },
+    { to: "/admin/fingerprint-stats", labelKey: "nav.fingerprintStats", icon: MdAnalytics },
     { to: "/admin/menu", labelKey: "nav.dailyMenu", icon: FiCoffee },
     { to: "/admin/reports", labelKey: "nav.reports", icon: FiFileText },
     { to: "/admin/analytics", labelKey: "nav.analytics", icon: FiBarChart2 },
     { to: "/admin/activity", labelKey: "nav.activity", icon: FiActivity },
+    { to: "/admin/notifications", labelKey: "nav.notifications", icon: FiBell },
+    { to: "/admin/store", labelKey: "nav.store", icon: FiPackage },
   ],
   CafeStaff: [
     { to: "/staff", labelKey: "nav.dashboard", icon: FiHome },
     { to: "/staff/verify", labelKey: "nav.faceVerify", icon: FiUserCheck },
+    { to: "/staff/fingerprint-verify", labelKey: "nav.fingerprintVerify", icon: MdFingerprint },
     { to: "/staff/register-special", labelKey: "nav.registerSpecial", icon: FiCalendar },
     { to: "/staff/today", labelKey: "nav.todayServed", icon: FiCheckSquare },
+    { to: "/staff/notifications", labelKey: "nav.notifications", icon: FiBell },
+    { to: "/staff/store", labelKey: "nav.store", icon: FiPackage },
   ],
   Student: [
     { to: "/student", labelKey: "nav.dashboard", icon: FiHome },
     { to: "/student/meal-status", labelKey: "nav.mealStatus", icon: FiCoffee },
     { to: "/student/face-register", labelKey: "nav.faceRegister", icon: FiCamera },
+    { to: "/student/fingerprint-register", labelKey: "nav.fingerprintRegister", icon: MdFingerprint },
     { to: "/student/history", labelKey: "nav.mealHistory", icon: FiClock },
     { to: "/student/menu", labelKey: "nav.todayMenu", icon: FiMenuIcon },
+    { to: "/student/notifications", labelKey: "nav.notifications", icon: FiBell },
   ],
 };
 

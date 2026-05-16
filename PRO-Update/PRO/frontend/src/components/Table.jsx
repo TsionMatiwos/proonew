@@ -3,6 +3,7 @@ import { useDarkMode } from "../hooks/useDarkMode.js";
 
 export const SimpleTable = ({ columns, data }) => {
   const isDark = useDarkMode();
+  const safeData = Array.isArray(data) ? data : [];
 
   return (
     <div className="glass-panel rounded-2xl overflow-hidden">
@@ -22,7 +23,7 @@ export const SimpleTable = ({ columns, data }) => {
           </tr>
         </thead>
         <tbody className={`divide-y ${isDark ? "divide-slate-800/50 bg-slate-900/20" : "divide-slate-200 bg-white"}`}>
-          {data.map((row, idx) => (
+          {safeData.map((row, idx) => (
             <tr key={idx} className={`transition-colors duration-150 ${isDark ? "hover:bg-slate-800/40" : "hover:bg-slate-50"}`}>
               {columns.map((col) => (
                 <td key={col.key} className={`px-4 py-3 text-xs ${isDark ? "text-slate-200" : "text-slate-900"}`}>
@@ -32,7 +33,7 @@ export const SimpleTable = ({ columns, data }) => {
             </tr>
           ))}
 
-          {data.length === 0 && (
+          {safeData.length === 0 && (
             <tr>
               <td
                 className={`px-4 py-4 text-center text-xs ${isDark ? "text-slate-200" : "text-slate-600"}`}

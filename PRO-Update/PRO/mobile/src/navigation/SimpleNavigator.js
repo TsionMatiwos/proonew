@@ -1,6 +1,6 @@
 import React from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Platform, Dimensions } from 'react-native';
+import { Feather as Icon, MaterialIcons } from '@expo/vector-icons';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { useTheme } from '../context/ThemeContext';
@@ -8,29 +8,46 @@ import { StudentDashboard } from '../screens/StudentDashboard';
 import { MealStatusScreen } from '../screens/MealStatusScreen';
 import { MenuScreen } from '../screens/MenuScreen';
 import { HistoryScreen } from '../screens/HistoryScreen';
+import { FaceRegisterScreen } from '../screens/FaceRegisterScreen';
+import { FingerprintRegisterScreen } from '../screens/FingerprintRegisterScreen';
+import { NotificationsScreen } from '../screens/NotificationsScreen';
+import { ProfileScreen } from '../screens/ProfileScreen';
+import { LoginScreen } from '../screens/LoginScreen';
 
-// Simple navigator for web preview (avoids iframe navigation issues)
 export const SimpleNavigator = () => {
   const [currentScreen, setCurrentScreen] = React.useState('Dashboard');
-  const { logout } = useAuth();
+  const { logout, isAuthenticated } = useAuth();
   const { t, L, lang, toggle } = useLanguage();
   const { isDark, toggleTheme } = useTheme();
 
   const handleSignOut = () => {
     logout();
-    window.location.reload();
+    if (Platform.OS === 'web') {
+      window.location.reload();
+    }
   };
 
   const renderScreen = () => {
+    if (!isAuthenticated) {
+      return <LoginScreen />;
+    }
     switch (currentScreen) {
       case 'Dashboard':
         return <StudentDashboard navigation={{ navigate: setCurrentScreen }} />;
       case 'MealStatus':
         return <MealStatusScreen navigation={{ navigate: setCurrentScreen }} />;
-      case 'Menu':
-        return <MenuScreen navigation={{ navigate: setCurrentScreen }} />;
+      case 'FaceRegister':
+        return <FaceRegisterScreen navigation={{ navigate: setCurrentScreen }} />;
+      case 'FingerprintRegister':
+        return <FingerprintRegisterScreen navigation={{ navigate: setCurrentScreen }} />;
       case 'History':
         return <HistoryScreen navigation={{ navigate: setCurrentScreen }} />;
+      case 'Menu':
+        return <MenuScreen navigation={{ navigate: setCurrentScreen }} />;
+      case 'Notifications':
+        return <NotificationsScreen navigation={{ navigate: setCurrentScreen }} />;
+      case 'Profile':
+        return <ProfileScreen navigation={{ navigate: setCurrentScreen }} />;
       default:
         return <StudentDashboard navigation={{ navigate: setCurrentScreen }} />;
     }
@@ -41,46 +58,40 @@ export const SimpleNavigator = () => {
       style={[styles.tabButton, currentScreen === name && styles.activeTab]}
       onPress={() => setCurrentScreen(name)}
     >
-      <Ionicons
-        name={icon}
-        size={20}
-        color={currentScreen === name ? '#3B82F6' : '#64748B'}
-      />
+      {name === 'FingerprintRegister' ? (
+        <MaterialIcons name="fingerprint" size={20} color={currentScreen === name ? '#3B82F6' : '#64748B'} />
+      ) : (
+        <Icon name={icon} size={20} color={currentScreen === name ? '#3B82F6' : '#64748B'} />
+      )}
       <Text style={[styles.tabLabel, currentScreen === name && styles.activeTabLabel]}>
         {label}
       </Text>
     </TouchableOpacity>
   );
 
+  if (!isAuthenticated) {
+    return <LoginScreen />;
+  }
+
   return (
     <View style={styles.container}>
-      <View style={styles.header}>
-        <View style={styles.headerLeft}>
-          <Text style={styles.headerTitle}>{L('Student Dashboard', 'የተማሪ እይታ')}</Text>
-          <Text style={styles.headerSubtitle}>{t('header.tagline')}</Text>
-        </View>
-        <View style={styles.headerButtons}>
-          <TouchableOpacity style={styles.iconButton} onPress={toggle}>
-            <Text style={styles.langText}>{lang === 'am' ? 'EN' : 'አማ'}</Text>
-          </TouchableOpacity>
-          <TouchableOpacity style={styles.iconButton} onPress={toggleTheme}>
-            <Ionicons name={isDark ? 'sunny' : 'moon'} size={16} color="#475569" />
-          </TouchableOpacity>
-          <TouchableOpacity style={[styles.iconButton, styles.logoutButton]} onPress={handleSignOut}>
-            <Ionicons name="log-out" size={16} color="#DC2626" />
-          </TouchableOpacity>
-        </View>
-      </View>
-
+      {/* APP CONTENT AREA */}
       <View style={styles.content}>
         {renderScreen()}
       </View>
 
+      {/* BOTTOM NAVIGATION BAR (Matches mobile app layout) */}
       <View style={styles.tabBar}>
-        <TabButton name="Dashboard" icon="home" label={L('Dashboard', 'ዳሽቦርድ')} />
-        <TabButton name="MealStatus" icon="restaurant" label={L('Meal Status', 'የምግብ ሁኔታ')} />
-        <TabButton name="Menu" icon="list" label={L('Menu', 'ምናሌ')} />
-        <TabButton name="History" icon="time" label={L('History', 'ታሪክ')} />
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.tabBarScroll}>
+          <TabButton name="Dashboard" icon="home" label={L('Dashboard', 'ዳሽቦርድ')} />
+          <TabButton name="MealStatus" icon="coffee" label={L('Meal', 'ምግብ')} />
+          <TabButton name="FaceRegister" icon="camera" label={L('Face', 'ፊት')} />
+          <TabButton name="FingerprintRegister" icon="user-check" label={L('Finger', 'አሻራ')} />
+          <TabButton name="History" icon="clock" label={L('History', 'ታሪክ')} />
+          <TabButton name="Menu" icon="list" label={L('Menu', 'ምናሌ')} />
+          <TabButton name="Notifications" icon="bell" label={L('Notif', 'ማሳወቂያ')} />
+          <TabButton name="Profile" icon="user" label={L('Profile', 'መገለጫ')} />
+        </ScrollView>
       </View>
     </View>
   );
@@ -91,78 +102,39 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: '#F1F5F9',
   },
-  header: {
-    backgroundColor: 'rgba(255, 255, 255, 0.95)',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-    paddingTop: 40,
-    borderBottomWidth: 1,
-    borderBottomColor: '#E2E8F0',
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-  },
-  headerLeft: {
-    flex: 1,
-  },
-  headerTitle: {
-    fontSize: 20,
-    fontWeight: 'bold',
-    color: '#0F172A',
-  },
-  headerSubtitle: {
-    fontSize: 12,
-    color: '#64748B',
-    marginTop: 2,
-  },
-  headerButtons: {
-    flexDirection: 'row',
-    gap: 8,
-  },
-  iconButton: {
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 8,
-    borderWidth: 1,
-    borderColor: '#E2E8F0',
-    backgroundColor: '#F8FAFC',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  logoutButton: {
-    backgroundColor: '#FEF2F2',
-    borderColor: '#FECACA',
-  },
-  langText: {
-    fontSize: 11,
-    fontWeight: '600',
-    color: '#475569',
-  },
   content: {
     flex: 1,
   },
   tabBar: {
-    flexDirection: 'row',
     backgroundColor: 'rgba(255, 255, 255, 0.95)',
     borderTopWidth: 1,
     borderTopColor: '#E2E8F0',
-    height: 60,
-    paddingBottom: 8,
-    paddingTop: 8,
+    height: 70,
+    paddingBottom: 10,
+    paddingTop: 10,
+  },
+  tabBarScroll: {
+    flexDirection: 'row',
+    paddingHorizontal: 10,
+    alignItems: 'center',
+    minWidth: '100%',
   },
   tabButton: {
-    flex: 1,
+    width: 75,
     alignItems: 'center',
     justifyContent: 'center',
   },
   activeTab: {
     borderTopWidth: 2,
     borderTopColor: '#3B82F6',
+    marginTop: -10,
+    paddingTop: 8,
   },
   tabLabel: {
     fontSize: 10,
     color: '#64748B',
     marginTop: 4,
+    textAlign: 'center',
   },
   activeTabLabel: {
     color: '#3B82F6',

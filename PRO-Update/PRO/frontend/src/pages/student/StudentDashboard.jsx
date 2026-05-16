@@ -11,31 +11,14 @@ export const StudentDashboard = () => {
   const { lang } = useLanguage();
   const L = (en, am) => (lang === "am" ? am : en);
   const navigate = useNavigate();
-  const [notifications, setNotifications] = useState([]);
   const [mealStatus, setMealStatus] = useState({
     breakfast: false,
     lunch: false,
     dinner: false,
   });
+  const [staffNotifications, setStaffNotifications] = useState([]);
 
   useEffect(() => {
-    // Load notifications
-    const loadNotifications = async () => {
-      try {
-        const res = await API.get("/student/notifications");
-        if (res.data) {
-          setNotifications(res.data.slice(0, 5)); // Show latest 5
-        }
-      } catch (err) {
-        // Fallback notifications
-        setNotifications([
-          { message: L("Your cafe access is active for this semester.", "በዚህ ሴሜስተር ወደ ካፌ መግባትዎ ንቁ ነው።"), type: "info", date: new Date() },
-          { message: L("Peak lunch time is 12:00–12:45. Come slightly earlier to reduce queue time.", "የምሳ ብዙ ተማሪዎች የሚመጡበት ሰዓት 12:00–12:45 ነው፤ ተራን ለመቀነስ በቀድሞ መመጣት ይመከራል።"), type: "info", date: new Date() },
-        ]);
-      }
-    };
-
-    // Load meal status
     const loadMealStatus = async () => {
       try {
         const today = new Date().toISOString().split('T')[0];
@@ -52,8 +35,19 @@ export const StudentDashboard = () => {
       }
     };
 
-    loadNotifications();
+    const loadStaffNotifications = async () => {
+      try {
+        const res = await API.get("/student/notifications");
+        const all = Array.isArray(res.data) ? res.data : [];
+        const staffOnly = all.filter((n) => n?.source === "staff").slice(0, 5);
+        setStaffNotifications(staffOnly);
+      } catch {
+        setStaffNotifications([]);
+      }
+    };
+
     loadMealStatus();
+    loadStaffNotifications();
   }, []);
 
   const getTodayStatus = () => {
@@ -76,6 +70,40 @@ export const StudentDashboard = () => {
         <StatCard label={L("Account Status", "የመለያ ሁኔታ")} value={L("Active", "ንቁ")} trend={L("Cafe access enabled", "ወደ ካፌ መግባት ተከፍቷል")} />
       </div>
 
+      {/* Biometric Registration Options */}
+      <div className={`glass-panel rounded-2xl p-4 ${isDark ? "text-white" : "text-slate-700"}`}>
+        <h3 className={`text-sm font-semibold mb-3 ${isDark ? "text-white" : "text-slate-900"}`}>
+          {L("Biometric Registration", "የባዮሜትሪክ ምዝገባ")}
+        </h3>
+        <div className="grid grid-cols-2 gap-3">
+          <button
+            onClick={() => navigate("/student/face-register")}
+            className={`p-3 rounded-xl text-xs font-medium transition ${
+              isDark
+                ? "bg-primary-500/20 text-primary-300 hover:bg-primary-500/30"
+                : "bg-primary-100 text-primary-700 hover:bg-primary-200"
+            }`}
+          >
+            <span className="block text-lg mb-1">📷</span>
+            {L("Register Face", "ፊት ምዝገባ")}
+          </button>
+          <button
+            onClick={() => navigate("/student/fingerprint-register")}
+            className={`p-3 rounded-xl text-xs font-medium transition ${
+              isDark
+                ? "bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30"
+                : "bg-emerald-100 text-emerald-700 hover:bg-emerald-200"
+            }`}
+          >
+            <span className="block text-lg mb-1">👆</span>
+            {L("Register Fingerprint", "አሳቢ ምዝገባ")}
+          </button>
+        </div>
+        <p className={`text-[10px] mt-2 ${isDark ? "text-slate-400" : "text-slate-500"}`}>
+          {L("Register your biometric data for quick and secure cafe access.", "ለፈጣን እና ደህና የካፌ መግቢያ የባዮሜትሪክ ዳታዎን ይመዝግቡ።")}
+        </p>
+      </div>
+
       <div className="glass-panel rounded-2xl p-4 space-y-2">
         <h3 className={`text-sm font-semibold ${isDark ? "text-white" : "text-slate-900"}`}>
           {L("Daily Menu", "ዕለታዊ ምናሌ")}
@@ -92,45 +120,73 @@ export const StudentDashboard = () => {
         </p>
       </div>
 
-      <div className="grid lg:grid-cols-2 gap-4">
-        <div className={`glass-panel rounded-2xl p-4 text-xs ${isDark ? "text-white" : "text-slate-700"}`}>
-          <div className="flex items-center justify-between mb-2">
-            <h3 className={`text-sm font-semibold ${isDark ? "text-white" : "text-slate-900"}`}>
-              {L("Notifications", "ማሳወቂያዎች")}
-            </h3>
+      {/* Fingerprint Registration Status */}
+      <div className={`glass-panel rounded-2xl p-4 ${isDark ? "text-white" : "text-slate-700"}`}>
+        <div className="flex items-center justify-between mb-2">
+          <h3 className={`text-sm font-semibold ${isDark ? "text-white" : "text-slate-900"}`}>
+            {L("Your Biometric Status", "የእርስዎ ባዮሜትሪክ ሁኔታ")}
+          </h3>
+        </div>
+        <ul className="text-xs space-y-2">
+          <li className="flex items-center gap-2">
+            <span className={isDark ? "text-emerald-400" : "text-emerald-600"}>✓</span>
+            <span>{L("Face Recognition: Registered", "የፊት ተመሳሳይነት: ተመዝግቧል")}</span>
+          </li>
+          <li className="flex items-center gap-2">
+            <span className={isDark ? "text-yellow-400" : "text-yellow-600"}>○</span>
+            <span>{L("Fingerprint (ZK): Not Registered", "የጣት አሻራ (ZK): አልተመዘገበም")}</span>
             <button
-              onClick={() => navigate("/student/meal-status")}
-              className={`text-[10px] px-2 py-1 rounded transition ${
-                isDark 
-                  ? "bg-primary-500/20 text-primary-300 hover:bg-primary-500/30" 
-                  : "bg-primary-100 text-primary-700 hover:bg-primary-200"
+              onClick={() => navigate("/student/fingerprint-register")}
+              className={`ml-2 px-2 py-0.5 rounded text-[10px] ${
+                isDark
+                  ? "bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30"
+                  : "bg-emerald-100 text-emerald-700 hover:bg-emerald-200"
               }`}
             >
-              {L("View Meal Status", "የምግብ ሁኔታ ማየት")}
+              {L("Register Now", "አሁን ይመዝገቡ")}
             </button>
-          </div>
-          <ul className="space-y-2">
-            {notifications.length > 0 ? (
-              notifications.map((notif, idx) => (
-                <li key={idx} className={`flex items-start gap-2 ${
-                  notif.type === "warning" 
+          </li>
+        </ul>
+      </div>
+
+      <div className={`glass-panel rounded-2xl p-4 text-xs ${isDark ? "text-white" : "text-slate-700"}`}>
+        <div className="flex items-center justify-between mb-2">
+          <h3 className={`text-sm font-semibold ${isDark ? "text-white" : "text-slate-900"}`}>
+            {L("Notifications (Cafe Staff)", "ማሳወቂያዎች (ካፌ ሰራተኞች)")}
+          </h3>
+          <button
+            onClick={() => navigate("/student/meal-status")}
+            className={`text-[10px] px-2 py-1 rounded transition ${
+              isDark
+                ? "bg-primary-500/20 text-primary-300 hover:bg-primary-500/30"
+                : "bg-primary-100 text-primary-700 hover:bg-primary-200"
+            }`}
+          >
+            {L("View Meal Status", "የምግብ ሁኔታ ማየት")}
+          </button>
+        </div>
+        <ul className="space-y-2">
+          {staffNotifications.length > 0 ? (
+            staffNotifications.map((notif, idx) => (
+              <li
+                key={idx}
+                className={`flex items-start gap-2 ${
+                  notif.type === "warning"
                     ? (isDark ? "text-yellow-200" : "text-yellow-700")
                     : (isDark ? "text-white" : "text-slate-700")
-                }`}>
-                  <span className="mt-0.5">•</span>
-                  <span>{notif.message}</span>
-                </li>
-              ))
-            ) : (
-              <>
-                <li>• {L("Your cafe access is active for this semester.", "በዚህ ሴሜስተር ወደ ካፌ መግባትዎ ንቁ ነው።")}</li>
-                <li>• {L("Peak lunch time is 12:00–12:45. Come earlier to avoid queue.", "የምሳ ብዙ ተማሪዎች የሚመጡበት ሰዓት 12:00–12:45 ነው፤ ተራን ለመቀነስ በቀድሞ መመጣት ይመከራል።")}</li>
-              </>
-            )}
-          </ul>
-        </div>
+                }`}
+              >
+                <span className="mt-0.5">•</span>
+                <span>{notif.message}</span>
+              </li>
+            ))
+          ) : (
+            <li>{L("No new notifications from cafe staff.", "አዲስ ማሳወቂያ ከካፌ ሰራተኞች የለም።")}</li>
+          )}
+        </ul>
+      </div>
 
-        <div className={`glass-panel rounded-2xl p-4 text-xs ${isDark ? "text-white" : "text-slate-700"}`}>
+      <div className={`glass-panel rounded-2xl p-4 text-xs ${isDark ? "text-white" : "text-slate-700"}`}>
           <h3 className={`text-sm font-semibold mb-2 ${isDark ? "text-white" : "text-slate-900"}`}>
             {L("Today's Meal Status", "ዛሬ የምግብ ሁኔታ")}
           </h3>
@@ -172,7 +228,6 @@ export const StudentDashboard = () => {
           >
             {L("View Full Details", "ሙሉ ዝርዝር ማየት")}
           </button>
-        </div>
       </div>
     </Layout>
   );

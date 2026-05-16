@@ -34,7 +34,16 @@ export const Login = () => {
     try {
       await login(email, password);
     } catch (err) {
-      setError(err?.response?.data?.message || t("login.failed"));
+      console.error("Login error:", err);
+      let errorMsg = t("login.failed");
+      if (err?.response?.data?.message) {
+        errorMsg = err.response.data.message;
+      } else if (err?.message) {
+        errorMsg = err.message;
+      } else if (err?.code === "ERR_NETWORK") {
+        errorMsg = "Cannot connect to server. Please make sure the backend is running on port 5000.";
+      }
+      setError(errorMsg);
     }
   };
 

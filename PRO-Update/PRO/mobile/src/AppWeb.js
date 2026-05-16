@@ -15,20 +15,21 @@ import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from './context/AuthContext';
 import { useLanguage } from './context/LanguageContext';
 import { useTheme } from './context/ThemeContext';
+import { FaceRegisterScreen } from './screens/FaceRegisterScreen';
 
 // Simple web app without React Navigation (avoids iframe issues)
 export default function AppWeb() {
   const [currentScreen, setCurrentScreen] = useState('dashboard');
-  const { user, token, login, logout, isAuthenticated } = useAuth();
+  const { user, login, logout, isAuthenticated, loading } = useAuth();
   const { t, L, lang, toggle } = useLanguage();
-  const { isDark, toggleTheme } = useTheme();
+  const { isDark, toggleTheme, colors } = useTheme();
   const [refreshing, setRefreshing] = useState(false);
   const [authChecked, setAuthChecked] = useState(false);
 
   // Login form state
   const [email, setEmail] = useState('student@bdu.edu');
   const [password, setPassword] = useState('Student@123');
-  const [loading, setLoading] = useState(false);
+  const [loginLoading, setLoginLoading] = useState(false);
 
   // Force re-render when auth state changes
   useEffect(() => {
@@ -43,7 +44,7 @@ export default function AppWeb() {
       return;
     }
 
-    setLoading(true);
+    setLoginLoading(true);
     try {
       console.log('Attempting login...');
       const result = await login({ email, password });
@@ -64,29 +65,22 @@ export default function AppWeb() {
         L('Error', 'ስህተት'),
         error.message || L('Connection failed. Please try again.', 'ግንኙነት አልተሳካም። እባክዎ እንደገና ይሞክሩ።')
       );
-    } finally {
-      setLoading(false);
-    }
+      } finally {
+        setLoginLoading(false);
+      }
   };
 
-  const handleSignOut = () => {
-    Alert.alert(
-      L('Sign Out', 'መውጣት'),
-      L('Are you sure you want to sign out?', 'በእርግጥ መውጣት ትፈልጋለህ?'),
-      [
-        { text: L('Cancel', 'ሰርዝ'), style: 'cancel' },
-        {
-          text: L('Sign Out', 'ውጣ'),
-          style: 'destructive',
-          onPress: async () => {
-            await logout();
-            // Reset to login state
-            setEmail('student@bdu.edu');
-            setPassword('Student@123');
-          }
-        },
-      ]
-    );
+  const handleBypass = async () => {
+    setLoginLoading(true);
+    await login({ email: 'student@bdu.edu', password: 'Student@123' });
+    setLoginLoading(false);
+  };
+
+  const handleSignOut = async () => {
+    await logout();
+    // Reset to login state
+    setEmail('student@bdu.edu');
+    setPassword('Student@123');
   };
 
   const onRefresh = () => {
@@ -95,243 +89,280 @@ export default function AppWeb() {
   };
 
   // Login Screen Component
-  const LoginScreen = () => (
-    <View style={styles.loginContainer}>
-      <View style={styles.loginCard}>
-        <Text style={styles.loginTitle}>Bahir Dar University</Text>
-        <Text style={styles.loginSubtitle}>University Cafe Management</Text>
-
-        <View style={styles.quickAccounts}>
-          <Text style={styles.quickAccountsTitle}>
-            {L('Quick test accounts', 'ፈጣን ፈተና መለያዎች')}
-          </Text>
-          <View style={styles.accountItem}>
-            <Text style={styles.accountRole}>{L('Student', 'ተማሪ')}</Text>
-            <Text style={styles.accountCredentials}>student@bdu.edu / Student@123</Text>
+  const LoginScreen = () => {
+    const { colors, isDark } = useTheme();
+    return (
+      <View style={[styles.loginContainer, { backgroundColor: colors.background }]}>
+        <View style={[styles.loginCard, { backgroundColor: colors.card }]}>
+          <View style={styles.loginToggles}>
+            <TouchableOpacity style={[styles.loginIconButton, { borderColor: colors.border }]} onPress={toggle}>
+              <Text style={[styles.loginLangText, { color: colors.text }]}>{lang === 'am' ? 'EN' : 'አማ'}</Text>
+            </TouchableOpacity>
+            <TouchableOpacity style={[styles.loginIconButton, { borderColor: colors.border }]} onPress={toggleTheme}>
+              <Ionicons name={isDark ? 'sunny' : 'moon'} size={18} color={colors.text} />
+            </TouchableOpacity>
           </View>
-        </View>
 
-        <Text style={styles.formTitle}>{L('Sign in', 'መግቢያ')}</Text>
+          <Text style={[styles.loginTitle, { color: colors.text }]}>Bahir Dar University</Text>
+          <Text style={styles.loginSubtitle}>University Cafe Management</Text>
 
-        <View style={styles.inputContainer}>
-          <Text style={styles.label}>{L('Email', 'ኢሜይል')}</Text>
-          <TextInput
-            style={styles.input}
-            value={email}
-            onChangeText={setEmail}
-            placeholder={L('Enter your email', 'ኢሜይልዎን ያስገቡ')}
-            autoCapitalize="none"
-            keyboardType="email-address"
-          />
-        </View>
-
-        <View style={styles.inputContainer}>
-          <Text style={styles.label}>{L('Password', 'የይለፍ ቃል')}</Text>
-          <TextInput
-            style={styles.input}
-            value={password}
-            onChangeText={setPassword}
-            placeholder={L('Enter your password', 'የይለፍ ቃልዎን ያስገቡ')}
-            secureTextEntry
-            autoCapitalize="none"
-          />
-        </View>
-
-        <TouchableOpacity
-          style={[styles.loginButton, loading && styles.loginButtonDisabled]}
-          onPress={handleLogin}
-          disabled={loading}
-        >
-          {loading ? (
-            <ActivityIndicator color="#FFFFFF" size="small" />
-          ) : (
-            <Text style={styles.loginButtonText}>{L('Sign in', 'መግቢያ')}</Text>
-          )}
-        </TouchableOpacity>
-      </View>
-    </View>
-  );
-
-  const TabButton = ({ name, icon, label }) => (
-    <TouchableOpacity
-      style={[styles.tabButton, currentScreen === name && styles.activeTab]}
-      onPress={() => setCurrentScreen(name)}
-    >
-      <Ionicons
-        name={icon}
-        size={22}
-        color={currentScreen === name ? '#3B82F6' : '#64748B'}
-      />
-      <Text style={[styles.tabLabel, currentScreen === name && styles.activeTabLabel]}>
-        {label}
-      </Text>
-    </TouchableOpacity>
-  );
-
-  // Dashboard Screen
-  const DashboardScreen = () => (
-    <ScrollView
-      style={styles.scrollView}
-      contentContainerStyle={styles.scrollContent}
-      refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} />}
-    >
-      {/* Profile Card */}
-      <View style={styles.profileCard}>
-        <View style={styles.profileIcon}>
-          <Ionicons name="person" size={28} color="#FFFFFF" />
-        </View>
-        <View style={styles.profileInfo}>
-          <Text style={styles.profileName}>{user?.name || L('Student', 'ተማሪ')}</Text>
-          <Text style={styles.profileEmail}>{user?.email || 'student@bdu.edu'}</Text>
-          <View style={styles.roleBadge}>
-            <Text style={styles.roleText}>{L('Student', 'ተማሪ')}</Text>
+          <View style={[styles.quickAccounts, { backgroundColor: isDark ? 'rgba(255,255,255,0.05)' : '#F9FAFB', borderColor: colors.border }]}>
+            <Text style={[styles.quickAccountsTitle, { color: colors.text }]}>
+              {L('Quick test accounts', 'ፈጣን ፈተና መለያዎች')}
+            </Text>
+            <View style={styles.accountItem}>
+              <Text style={styles.accountRole}>{L('Student', 'ተማሪ')}</Text>
+              <Text style={[styles.accountCredentials, { color: colors.textSecondary }]}>student@bdu.edu / Student@123</Text>
+            </View>
           </View>
-        </View>
-      </View>
 
-      {/* Stats Cards */}
-      <View style={styles.card}>
-        <Text style={styles.cardLabel}>{L('TODAY STATUS', 'የዛሬ ሁኔታ')}</Text>
-        <View style={styles.statRow}>
-          <Text style={styles.statValue}>{L('Breakfast, Lunch received', 'ቁርስ፣ ምሳ ተቀብለዋል')}</Text>
-          <Text style={styles.statTrend}>{L('Full attendance', 'ሙሉ መገኘት')}</Text>
-        </View>
-      </View>
+          <Text style={[styles.formTitle, { color: colors.text }]}>{L('Sign in', 'መግቢያ')}</Text>
 
-      <View style={styles.card}>
-        <Text style={styles.cardLabel}>{L('MEALS THIS WEEK', 'በዚህ ሳምንት')}</Text>
-        <View style={styles.statRow}>
-          <Text style={styles.statValue}>12</Text>
-          <Text style={styles.statTrend}>{L('Full attendance', 'ሙሉ መገኘት')}</Text>
-        </View>
-      </View>
+          <View style={styles.inputContainer}>
+            <Text style={[styles.label, { color: colors.text }]}>{L('Email', 'ኢሜይል')}</Text>
+            <TextInput
+              style={[styles.input, { backgroundColor: colors.background, borderColor: colors.border, color: colors.text }]}
+              value={email}
+              onChangeText={setEmail}
+              placeholder={L('Enter your email', 'ኢሜይልዎን ያስገቡ')}
+              autoCapitalize="none"
+              keyboardType="email-address"
+            />
+          </View>
 
-      <View style={styles.card}>
-        <Text style={styles.cardLabel}>{L('ACCOUNT STATUS', 'የመለያ ሁኔታ')}</Text>
-        <View style={styles.statRow}>
-          <Text style={styles.statValue}>{L('Active', 'ንቁ')}</Text>
-          <Text style={styles.statTrend}>{L('Cafe access enabled', 'ወደ ካፌ መግባት ተከፍቷል')}</Text>
-        </View>
-      </View>
+          <View style={styles.inputContainer}>
+            <Text style={[styles.label, { color: colors.text }]}>{L('Password', 'የይለፍ ቃል')}</Text>
+            <TextInput
+              style={[styles.input, { backgroundColor: colors.background, borderColor: colors.border, color: colors.text }]}
+              value={password}
+              onChangeText={setPassword}
+              placeholder={L('Enter your password', 'የይለፍ ቃልዎን ያስገቡ')}
+              secureTextEntry
+              autoCapitalize="none"
+            />
+          </View>
 
-      {/* Daily Menu */}
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>{L('Daily Menu', 'ዕለታዊ ምናሌ')}</Text>
-        <Text style={styles.menuItem}>{L('Breakfast: Chechebsa + Milk', 'ቁርስ: ቸቸብሳ + ወተት')}</Text>
-        <Text style={styles.menuItem}>{L('Lunch: Rice + Wot', 'ምሳ: ሩዝ + ዎት')}</Text>
-        <Text style={styles.menuItem}>{L('Dinner: Pasta + Sauce', 'እራት: ፓስታ + ሶስ')}</Text>
-      </View>
+           <TouchableOpacity
+            style={[styles.loginButton, loginLoading && styles.loginButtonDisabled]}
+            onPress={handleLogin}
+            disabled={loginLoading}
+          >
+            {loginLoading ? (
+              <ActivityIndicator color="#FFFFFF" size="small" />
+            ) : (
+              <Text style={styles.loginButtonText}>{L('Sign in', 'መግቢያ')}</Text>
+            )}
+          </TouchableOpacity>
 
-      {/* Notifications */}
-      <View style={styles.card}>
-        <View style={styles.cardHeader}>
-          <Text style={styles.cardTitle}>{L('Notifications', 'ማሳወቂያዎች')}</Text>
-          <TouchableOpacity style={styles.smallButton} onPress={() => setCurrentScreen('mealStatus')}>
-            <Text style={styles.smallButtonText}>{L('View Meal Status', 'የምግብ ሁኔታ')}</Text>
+          <TouchableOpacity
+            style={styles.bypassButton}
+            onPress={handleBypass}
+            disabled={loginLoading}
+          >
+            <Text style={[styles.bypassButtonText, { color: colors.primary }]}>
+              {L('Bypass Login (Demo Mode)', 'በዴሞ መግቢያ ይለፉ')}
+            </Text>
           </TouchableOpacity>
         </View>
-        <View style={styles.notificationItem}>
-          <Text style={styles.bullet}>•</Text>
-          <Text style={styles.notificationText}>{L('Your cafe access is active for this semester.', 'በዚህ ሴሜስተር ወደ ካፌ መግባትዎ ንቁ ነው።')}</Text>
-        </View>
-        <View style={styles.notificationItem}>
-          <Text style={styles.bullet}>•</Text>
-          <Text style={styles.notificationText}>{L('Peak lunch time is 12:00–12:45. Come earlier to avoid queue.', 'የምሳ ብዙ ተማሪዎች የሚመጡበት ሰዓት 12:00–12:45 ነው፤ ተራን ለመቀነስ በቀድሞ መመጣት ይመከራል።')}</Text>
-        </View>
       </View>
+    );
+  };
 
-      {/* Today's Meal Status */}
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>{L("Today's Meal Status", 'ዛሬ የምግብ ሁኔታ')}</Text>
-        <View style={styles.mealRow}>
-          <Text style={styles.mealLabel}>{L('Breakfast:', 'ቁርስ:')}</Text>
-          <View style={[styles.badge, styles.receivedBadge]}>
-            <Text style={styles.receivedText}>{L('Received', 'ተቀብለዋል')}</Text>
+  const TabButton = ({ name, icon, label }) => {
+    const { colors } = useTheme();
+    return (
+      <TouchableOpacity
+        style={[styles.tabButton, currentScreen === name && styles.activeTab]}
+        onPress={() => setCurrentScreen(name)}
+      >
+        <Ionicons
+          name={icon}
+          size={22}
+          color={currentScreen === name ? '#3B82F6' : colors.textSecondary}
+        />
+        <Text style={[styles.tabLabel, currentScreen === name && styles.activeTabLabel, { color: currentScreen === name ? '#3B82F6' : colors.textSecondary }]}>
+          {label}
+        </Text>
+      </TouchableOpacity>
+    );
+  };
+
+  // Dashboard Screen
+  const DashboardScreen = () => {
+    const { colors, isDark } = useTheme();
+    return (
+      <ScrollView
+        style={styles.scrollView}
+        contentContainerStyle={styles.scrollContent}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} />}
+      >
+        {/* Profile Card */}
+        <View style={[styles.profileCard, { backgroundColor: colors.card }]}>
+          <View style={styles.profileIcon}>
+            <Ionicons name="person" size={28} color="#FFFFFF" />
+          </View>
+          <View style={styles.profileInfo}>
+            <Text style={[styles.profileName, { color: colors.text }]}>{user?.name || L('Student', 'ተማሪ')}</Text>
+            <Text style={[styles.profileEmail, { color: colors.textSecondary }]}>{user?.email || 'student@bdu.edu'}</Text>
+            <View style={styles.roleBadge}>
+              <Text style={styles.roleText}>{L('Student', 'ተማሪ')}</Text>
+            </View>
           </View>
         </View>
-        <View style={styles.mealRow}>
-          <Text style={styles.mealLabel}>{L('Lunch:', 'ምሳ:')}</Text>
-          <View style={[styles.badge, styles.receivedBadge]}>
-            <Text style={styles.receivedText}>{L('Received', 'ተቀብለዋል')}</Text>
+
+        {/* Stats Cards */}
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardLabel, { color: colors.textSecondary }]}>{L('TODAY STATUS', 'የዛሬ ሁኔታ')}</Text>
+          <View style={styles.statRow}>
+            <Text style={[styles.statValue, { color: colors.text }]}>{L('Breakfast, Lunch received', 'ቁርስ፣ ምሳ ተቀብለዋል')}</Text>
+            <Text style={styles.statTrend}>{L('Full attendance', 'ሙሉ መገኘት')}</Text>
           </View>
         </View>
-        <View style={styles.mealRow}>
-          <Text style={styles.mealLabel}>{L('Dinner:', 'እራት:')}</Text>
-          <View style={[styles.badge, styles.notReceivedBadge]}>
-            <Text style={styles.notReceivedText}>{L('Not received', 'አልተቀበለም')}</Text>
+
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardLabel, { color: colors.textSecondary }]}>{L('MEALS THIS WEEK', 'በዚህ ሳምንት')}</Text>
+          <View style={styles.statRow}>
+            <Text style={[styles.statValue, { color: colors.text }]}>12</Text>
+            <Text style={styles.statTrend}>{L('Full attendance', 'ሙሉ መገኘት')}</Text>
           </View>
         </View>
-        <TouchableOpacity style={styles.primaryButton} onPress={() => setCurrentScreen('mealStatus')}>
-          <Text style={styles.primaryButtonText}>{L('View Full Details', 'ሙሉ ዝርዝር')}</Text>
-        </TouchableOpacity>
-      </View>
-    </ScrollView>
-  );
+
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardLabel, { color: colors.textSecondary }]}>{L('ACCOUNT STATUS', 'የመለያ ሁኔታ')}</Text>
+          <View style={styles.statRow}>
+            <Text style={[styles.statValue, { color: colors.text }]}>{L('Active', 'ንቁ')}</Text>
+            <Text style={styles.statTrend}>{L('Cafe access enabled', 'ወደ ካፌ መግባት ተከፍቷል')}</Text>
+          </View>
+        </View>
+
+        {/* Daily Menu */}
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardTitle, { color: colors.text }]}>{L('Daily Menu', 'ዕለታዊ ምናሌ')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>{L('Breakfast: Chechebsa + Milk', 'ቁርስ: ቸቸብሳ + ወተት')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>{L('Lunch: Rice + Wot', 'ምሳ: ሩዝ + ዎት')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>{L('Dinner: Pasta + Sauce', 'እራት: ፓስታ + ሶስ')}</Text>
+        </View>
+
+        {/* Notifications */}
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <View style={styles.cardHeader}>
+            <Text style={[styles.cardTitle, { color: colors.text }]}>{L('Notifications', 'ማሳወቂያዎች')}</Text>
+            <TouchableOpacity style={[styles.smallButton, { backgroundColor: isDark ? 'rgba(59, 130, 246, 0.2)' : 'rgba(59, 130, 246, 0.1)' }]} onPress={() => setCurrentScreen('mealStatus')}>
+              <Text style={styles.smallButtonText}>{L('View Meal Status', 'የምግብ ሁኔታ')}</Text>
+            </TouchableOpacity>
+          </View>
+          <View style={styles.notificationItem}>
+            <Text style={[styles.bullet, { color: colors.textSecondary }]}>•</Text>
+            <Text style={[styles.notificationText, { color: colors.textSecondary }]}>{L('Your cafe access is active for this semester.', 'በዚህ ሴሜስተር ወደ ካፌ መግባትዎ ንቁ ነው።')}</Text>
+          </View>
+          <View style={styles.notificationItem}>
+            <Text style={[styles.bullet, { color: colors.textSecondary }]}>•</Text>
+            <Text style={[styles.notificationText, { color: colors.textSecondary }]}>{L('Peak lunch time is 12:00–12:45. Come earlier to avoid queue.', 'የምሳ ብዙ ተማሪዎች የሚመጡበት ሰዓት 12:00–12:45 ነው፤ ተራን ለመቀነስ በቀድሞ መመጣት ይመከራል።')}</Text>
+          </View>
+        </View>
+
+        {/* Today's Meal Status */}
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardTitle, { color: colors.text }]}>{L("Today's Meal Status", 'ዛሬ የምግብ ሁኔታ')}</Text>
+          <View style={styles.mealRow}>
+            <Text style={[styles.mealLabel, { color: colors.textSecondary }]}>{L('Breakfast:', 'ቁርስ:')}</Text>
+            <View style={[styles.badge, styles.receivedBadge]}>
+              <Text style={styles.receivedText}>{L('Received', 'ተቀብለዋል')}</Text>
+            </View>
+          </View>
+          <View style={styles.mealRow}>
+            <Text style={[styles.mealLabel, { color: colors.textSecondary }]}>{L('Lunch:', 'ምሳ:')}</Text>
+            <View style={[styles.badge, styles.receivedBadge]}>
+              <Text style={styles.receivedText}>{L('Received', 'ተቀብለዋል')}</Text>
+            </View>
+          </View>
+          <View style={styles.mealRow}>
+            <Text style={[styles.mealLabel, { color: colors.textSecondary }]}>{L('Dinner:', 'እራት:')}</Text>
+            <View style={[styles.badge, styles.notReceivedBadge]}>
+              <Text style={styles.notReceivedText}>{L('Not received', 'አልተቀበለም')}</Text>
+            </View>
+          </View>
+          <TouchableOpacity style={styles.primaryButton} onPress={() => setCurrentScreen('mealStatus')}>
+            <Text style={styles.primaryButtonText}>{L('View Full Details', 'ሙሉ ዝርዝር')}</Text>
+          </TouchableOpacity>
+        </View>
+      </ScrollView>
+    );
+  };
 
   // Meal Status Screen
-  const MealStatusScreen = () => (
-    <ScrollView style={styles.scrollView} contentContainerStyle={styles.scrollContent}>
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>{L('Current Day Status', 'የአሁኑ ቀን ሁኔታ')}</Text>
-        <Text style={styles.statusText}>{L('Breakfast: Received at 7:30 AM', 'ቁርስ：በ7:30 ሰዓት ተቀብለዋል')}</Text>
-        <Text style={styles.statusText}>{L('Lunch: Received at 12:15 PM', 'ምሳ：በ12:15 ሰዓት ተቀብለዋል')}</Text>
-        <Text style={styles.statusText}>{L('Dinner: Not yet received', 'እራት：አልተቀበሉም')}</Text>
-      </View>
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>{L('This Week Summary', 'በዚህ ሳምንት ማጠቃለያ')}</Text>
-        <Text style={styles.statusText}>{L('Total meals: 12', 'ጠቅላላ ምግቦች፡ 12')}</Text>
-        <Text style={styles.statusText}>{L('Full attendance', 'ሙሉ መገኘት')}</Text>
-      </View>
-    </ScrollView>
-  );
+  const MealStatusScreen = () => {
+    const { colors } = useTheme();
+    return (
+      <ScrollView style={styles.scrollView} contentContainerStyle={styles.scrollContent}>
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardTitle, { color: colors.text }]}>{L('Current Day Status', 'የአሁኑ ቀን ሁኔታ')}</Text>
+          <Text style={[styles.statusText, { color: colors.textSecondary }]}>{L('Breakfast: Received at 7:30 AM', 'ቁርስ：በ7:30 ሰዓት ተቀብለዋል')}</Text>
+          <Text style={[styles.statusText, { color: colors.textSecondary }]}>{L('Lunch: Received at 12:15 PM', 'ምሳ：በ12:15 ሰዓት ተቀብለዋል')}</Text>
+          <Text style={[styles.statusText, { color: colors.textSecondary }]}>{L('Dinner: Not yet received', 'እራት：አልተቀበሉም')}</Text>
+        </View>
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardTitle, { color: colors.text }]}>{L('This Week Summary', 'በዚህ ሳምንት ማጠቃለያ')}</Text>
+          <Text style={[styles.statusText, { color: colors.textSecondary }]}>{L('Total meals: 12', 'ጠቅላላ ምግቦች፡ 12')}</Text>
+          <Text style={[styles.statusText, { color: colors.textSecondary }]}>{L('Full attendance', 'ሙሉ መገኘት')}</Text>
+        </View>
+      </ScrollView>
+    );
+  };
 
   // Menu Screen
-  const MenuScreen = () => (
-    <ScrollView style={styles.scrollView} contentContainerStyle={styles.scrollContent}>
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>{L("Today's Menu", 'የዛሬ ምናሌ')}</Text>
-        <Text style={styles.menuSection}>{L('Breakfast', 'ቁርስ')}</Text>
-        <Text style={styles.menuItem}>• {L('Chechebsa with honey', 'ቸቸብሳ በማር')}</Text>
-        <Text style={styles.menuItem}>• {L('Milk or tea', 'ወተት ወይም ሻይ')}</Text>
+  const MenuScreen = () => {
+    const { colors } = useTheme();
+    return (
+      <ScrollView style={styles.scrollView} contentContainerStyle={styles.scrollContent}>
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardTitle, { color: colors.text }]}>{L("Today's Menu", 'የዛሬ ምናሌ')}</Text>
+          <Text style={styles.menuSection}>{L('Breakfast', 'ቁርስ')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>• {L('Chechebsa with honey', 'ቸቸብሳ በማር')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>• {L('Milk or tea', 'ወተት ወይም ሻይ')}</Text>
 
-        <Text style={styles.menuSection}>{L('Lunch', 'ምሳ')}</Text>
-        <Text style={styles.menuItem}>• {L('Rice with Wot', 'ሩዝ ከዎት ጋር')}</Text>
-        <Text style={styles.menuItem}>• {L('Salad', 'ሰላጣ')}</Text>
+          <Text style={styles.menuSection}>{L('Lunch', 'ምሳ')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>• {L('Rice with Wot', 'ሩዝ ከዎት ጋር')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>• {L('Salad', 'ሰላጣ')}</Text>
 
-        <Text style={styles.menuSection}>{L('Dinner', 'እራት')}</Text>
-        <Text style={styles.menuItem}>• {L('Pasta with sauce', 'ፓስታ ከሶስ ጋር')}</Text>
-        <Text style={styles.menuItem}>• {L('Bread', 'ዳቦ')}</Text>
-      </View>
-    </ScrollView>
-  );
+          <Text style={styles.menuSection}>{L('Dinner', 'እራት')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>• {L('Pasta with sauce', 'ፓስታ ከሶስ ጋር')}</Text>
+          <Text style={[styles.menuItem, { color: colors.textSecondary }]}>• {L('Bread', 'ዳቦ')}</Text>
+        </View>
+      </ScrollView>
+    );
+  };
 
   // History Screen
-  const HistoryScreen = () => (
-    <ScrollView style={styles.scrollView} contentContainerStyle={styles.scrollContent}>
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>{L('Meal History', 'የምግብ ታሪክ')}</Text>
-        <View style={styles.historyRow}>
-          <Text style={styles.historyDate}>{L('Today', 'ዛሬ')}</Text>
-          <Text style={styles.historyStatus}>{L('2/3 meals', '2/3 ምግቦች')}</Text>
+  const HistoryScreen = () => {
+    const { colors } = useTheme();
+    return (
+      <ScrollView style={styles.scrollView} contentContainerStyle={styles.scrollContent}>
+        <View style={[styles.card, { backgroundColor: colors.card }]}>
+          <Text style={[styles.cardTitle, { color: colors.text }]}>{L('Meal History', 'የምግብ ታሪክ')}</Text>
+          <View style={[styles.historyRow, { borderBottomColor: colors.border }]}>
+            <Text style={[styles.historyDate, { color: colors.textSecondary }]}>{L('Today', 'ዛሬ')}</Text>
+            <Text style={styles.historyStatus}>{L('2/3 meals', '2/3 ምግቦች')}</Text>
+          </View>
+          <View style={[styles.historyRow, { borderBottomColor: colors.border }]}>
+            <Text style={[styles.historyDate, { color: colors.textSecondary }]}>{L('Yesterday', 'ትላንት')}</Text>
+            <Text style={styles.historyStatus}>{L('3/3 meals', '3/3 ምግቦች')}</Text>
+          </View>
+          <View style={[styles.historyRow, { borderBottomColor: colors.border }]}>
+            <Text style={[styles.historyDate, { color: colors.textSecondary }]}>{L('2 days ago', 'ከ2 ቀኖች በፊት')}</Text>
+            <Text style={styles.historyStatus}>{L('3/3 meals', '3/3 ምግቦች')}</Text>
+          </View>
+          <View style={[styles.historyRow, { borderBottomColor: colors.border }]}>
+            <Text style={[styles.historyDate, { color: colors.textSecondary }]}>{L('3 days ago', 'ከ3 ቀኖች በፊት')}</Text>
+            <Text style={styles.historyStatus}>{L('3/3 meals', '3/3 ምግቦች')}</Text>
+          </View>
         </View>
-        <View style={styles.historyRow}>
-          <Text style={styles.historyDate}>{L('Yesterday', 'ትላንት')}</Text>
-          <Text style={styles.historyStatus}>{L('3/3 meals', '3/3 ምግቦች')}</Text>
-        </View>
-        <View style={styles.historyRow}>
-          <Text style={styles.historyDate}>{L('2 days ago', 'ከ2 ቀኖች በፊት')}</Text>
-          <Text style={styles.historyStatus}>{L('3/3 meals', '3/3 ምግቦች')}</Text>
-        </View>
-        <View style={styles.historyRow}>
-          <Text style={styles.historyDate}>{L('3 days ago', 'ከ3 ቀኖች በፊት')}</Text>
-          <Text style={styles.historyStatus}>{L('3/3 meals', '3/3 ምግቦች')}</Text>
-        </View>
-      </View>
-      <TouchableOpacity style={styles.secondaryButton}>
-        <Text style={styles.secondaryButtonText}>{L('Export as PDF', 'እንደ PDF ላክ')}</Text>
-      </TouchableOpacity>
-    </ScrollView>
-  );
+        <TouchableOpacity style={[styles.secondaryButton, { backgroundColor: colors.card, borderColor: colors.border }]}>
+          <Text style={[styles.secondaryButtonText, { color: colors.text }]}>{L('Export as PDF', 'እንደ PDF ላክ')}</Text>
+        </TouchableOpacity>
+      </ScrollView>
+    );
+  };
 
   const renderScreen = () => {
     switch (currentScreen) {
@@ -339,31 +370,41 @@ export default function AppWeb() {
       case 'mealStatus': return <MealStatusScreen />;
       case 'menu': return <MenuScreen />;
       case 'history': return <HistoryScreen />;
+      case 'faceRegister': return <FaceRegisterScreen navigation={{ navigate: setCurrentScreen }} />;
       default: return <DashboardScreen />;
     }
   };
 
-  // Show login screen if not authenticated or still loading
+  // Wait for AsyncStorage / localStorage hydration before login vs dashboard
+  if (loading) {
+    return (
+      <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#F1F5F9' }}>
+        <ActivityIndicator size="large" color="#3B82F6" />
+      </View>
+    );
+  }
+
+  // Show login screen if not authenticated
   if (!isAuthenticated) {
     return <LoginScreen />;
   }
 
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, { backgroundColor: colors.background }]}>
       {/* Header */}
-      <View style={styles.header}>
+      <View style={[styles.header, { backgroundColor: colors.header, borderBottomColor: colors.border }]}>
         <View style={styles.headerLeft}>
-          <Text style={styles.headerTitle}>BDU Cafe</Text>
-          <Text style={styles.headerSubtitle}>{L('Student Dashboard', 'የተማሪ እይታ')}</Text>
+          <Text style={[styles.headerTitle, { color: colors.text }]}>BDU Cafe</Text>
+          <Text style={[styles.headerSubtitle, { color: colors.textSecondary }]}>{L('Student Dashboard', 'የተማሪ እይታ')}</Text>
         </View>
         <View style={styles.headerButtons}>
-          <TouchableOpacity style={styles.iconButton} onPress={toggle}>
-            <Text style={styles.langText}>{lang === 'am' ? 'EN' : 'አማ'}</Text>
+          <TouchableOpacity style={[styles.iconButton, { backgroundColor: colors.card, borderColor: colors.border }]} onPress={toggle}>
+            <Text style={[styles.langText, { color: colors.text }]}>{lang === 'am' ? 'EN' : 'አማ'}</Text>
           </TouchableOpacity>
-          <TouchableOpacity style={styles.iconButton} onPress={toggleTheme}>
-            <Ionicons name={isDark ? 'sunny' : 'moon'} size={16} color="#475569" />
+          <TouchableOpacity style={[styles.iconButton, { backgroundColor: colors.card, borderColor: colors.border }]} onPress={toggleTheme}>
+            <Ionicons name={isDark ? 'sunny' : 'moon'} size={16} color={colors.text} />
           </TouchableOpacity>
-          <TouchableOpacity style={[styles.iconButton, styles.logoutButton]} onPress={handleSignOut}>
+          <TouchableOpacity style={[styles.iconButton, styles.logoutButton, { backgroundColor: isDark ? 'rgba(220, 38, 38, 0.1)' : '#FEF2F2', borderColor: isDark ? 'rgba(220, 38, 38, 0.3)' : '#FECACA' }]} onPress={handleSignOut}>
             <Ionicons name="log-out" size={16} color="#DC2626" />
           </TouchableOpacity>
         </View>
@@ -375,10 +416,11 @@ export default function AppWeb() {
       </View>
 
       {/* Bottom Tab Bar */}
-      <View style={styles.tabBar}>
+      <View style={[styles.tabBar, { backgroundColor: colors.header, borderTopColor: colors.border }]}>
         <TabButton name="dashboard" icon="home" label={L('Dashboard', 'ዳሽቦርድ')} />
         <TabButton name="mealStatus" icon="restaurant" label={L('Meal', 'ምግብ')} />
         <TabButton name="menu" icon="list" label={L('Menu', 'ምናሌ')} />
+        <TabButton name="faceRegister" icon="camera" label={L('Face', 'ፊት')} />
         <TabButton name="history" icon="time" label={L('History', 'ታሪክ')} />
       </View>
     </View>
@@ -388,15 +430,12 @@ export default function AppWeb() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#F1F5F9',
   },
   header: {
-    backgroundColor: '#FFFFFF',
     paddingHorizontal: 16,
     paddingVertical: 12,
     paddingTop: 40,
     borderBottomWidth: 1,
-    borderBottomColor: '#E2E8F0',
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
@@ -407,11 +446,9 @@ const styles = StyleSheet.create({
   headerTitle: {
     fontSize: 20,
     fontWeight: 'bold',
-    color: '#0F172A',
   },
   headerSubtitle: {
     fontSize: 12,
-    color: '#64748B',
     marginTop: 2,
   },
   headerButtons: {
@@ -423,19 +460,14 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
-    backgroundColor: '#F8FAFC',
     justifyContent: 'center',
     alignItems: 'center',
   },
   logoutButton: {
-    backgroundColor: '#FEF2F2',
-    borderColor: '#FECACA',
   },
   langText: {
     fontSize: 11,
     fontWeight: '600',
-    color: '#475569',
   },
   content: {
     flex: 1,
@@ -449,7 +481,6 @@ const styles = StyleSheet.create({
   },
   // Profile
   profileCard: {
-    backgroundColor: '#FFFFFF',
     borderRadius: 16,
     padding: 20,
     marginBottom: 16,
@@ -476,12 +507,10 @@ const styles = StyleSheet.create({
   profileName: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#0F172A',
     marginBottom: 4,
   },
   profileEmail: {
     fontSize: 12,
-    color: '#64748B',
     marginBottom: 6,
   },
   roleBadge: {
@@ -498,7 +527,6 @@ const styles = StyleSheet.create({
   },
   // Cards
   card: {
-    backgroundColor: '#FFFFFF',
     borderRadius: 16,
     padding: 16,
     marginBottom: 16,
@@ -511,7 +539,6 @@ const styles = StyleSheet.create({
   cardLabel: {
     fontSize: 11,
     fontWeight: '600',
-    color: '#64748B',
     textTransform: 'uppercase',
     letterSpacing: 0.5,
     marginBottom: 8,
@@ -519,7 +546,6 @@ const styles = StyleSheet.create({
   cardTitle: {
     fontSize: 14,
     fontWeight: '600',
-    color: '#0F172A',
     marginBottom: 12,
   },
   cardHeader: {
@@ -537,7 +563,6 @@ const styles = StyleSheet.create({
   statValue: {
     fontSize: 20,
     fontWeight: 'bold',
-    color: '#0F172A',
     flex: 1,
   },
   statTrend: {
@@ -559,7 +584,6 @@ const styles = StyleSheet.create({
   },
   menuItem: {
     fontSize: 12,
-    color: '#334155',
     marginBottom: 4,
   },
   // Notifications
@@ -568,14 +592,12 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   bullet: {
-    color: '#64748B',
     marginRight: 8,
     fontSize: 12,
   },
   notificationText: {
     flex: 1,
     fontSize: 12,
-    color: '#334155',
     lineHeight: 18,
   },
   // Meal status
@@ -587,7 +609,6 @@ const styles = StyleSheet.create({
   },
   mealLabel: {
     fontSize: 12,
-    color: '#334155',
   },
   badge: {
     paddingHorizontal: 8,
@@ -612,7 +633,6 @@ const styles = StyleSheet.create({
   },
   statusText: {
     fontSize: 12,
-    color: '#334155',
     marginBottom: 8,
   },
   // History
@@ -625,7 +645,6 @@ const styles = StyleSheet.create({
   },
   historyDate: {
     fontSize: 12,
-    color: '#334155',
   },
   historyStatus: {
     fontSize: 12,
@@ -657,24 +676,19 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   secondaryButton: {
-    backgroundColor: '#FFFFFF',
     borderRadius: 8,
     paddingVertical: 10,
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: '#E2E8F0',
   },
   secondaryButtonText: {
-    color: '#0F172A',
     fontSize: 12,
     fontWeight: '600',
   },
   // Tab Bar
   tabBar: {
     flexDirection: 'row',
-    backgroundColor: '#FFFFFF',
     borderTopWidth: 1,
-    borderTopColor: '#E2E8F0',
     height: 60,
     paddingBottom: 8,
     paddingTop: 8,
@@ -704,13 +718,11 @@ const styles = StyleSheet.create({
   // Login styles
   loginContainer: {
     flex: 1,
-    backgroundColor: '#F1F5F9',
     justifyContent: 'center',
     alignItems: 'center',
     padding: 24,
   },
   loginCard: {
-    backgroundColor: '#FFFFFF',
     borderRadius: 16,
     padding: 32,
     width: '100%',
@@ -721,12 +733,30 @@ const styles = StyleSheet.create({
     shadowRadius: 8,
     elevation: 5,
   },
-  loginTitle: {
+   loginTitle: {
     fontSize: 28,
     fontWeight: 'bold',
-    color: '#0F172A',
     marginBottom: 8,
     textAlign: 'center',
+    marginTop: 16,
+  },
+  loginToggles: {
+    flexDirection: 'row',
+    justifyContent: 'flex-end',
+    gap: 12,
+    marginBottom: 8,
+  },
+  loginIconButton: {
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 8,
+    borderWidth: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  loginLangText: {
+    fontSize: 12,
+    fontWeight: '600',
   },
   loginSubtitle: {
     fontSize: 18,
@@ -735,17 +765,14 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   quickAccounts: {
-    backgroundColor: '#F9FAFB',
     borderRadius: 12,
     padding: 16,
     marginBottom: 24,
     borderWidth: 1,
-    borderColor: '#E5E7EB',
   },
   quickAccountsTitle: {
     fontSize: 14,
     fontWeight: '600',
-    color: '#374151',
     marginBottom: 12,
   },
   accountItem: {
@@ -759,12 +786,10 @@ const styles = StyleSheet.create({
   },
   accountCredentials: {
     fontSize: 12,
-    color: '#6B7280',
   },
   formTitle: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#0F172A',
     marginBottom: 20,
   },
   inputContainer: {
@@ -773,18 +798,14 @@ const styles = StyleSheet.create({
   label: {
     fontSize: 14,
     fontWeight: '600',
-    color: '#374151',
     marginBottom: 8,
   },
   input: {
     borderWidth: 1,
-    borderColor: '#D1D5DB',
     borderRadius: 8,
     paddingHorizontal: 16,
     paddingVertical: 12,
     fontSize: 14,
-    color: '#0F172A',
-    backgroundColor: '#FFFFFF',
   },
   loginButton: {
     backgroundColor: '#3B82F6',
@@ -796,9 +817,19 @@ const styles = StyleSheet.create({
   loginButtonDisabled: {
     backgroundColor: '#D1D5DB',
   },
-  loginButtonText: {
+   loginButtonText: {
     color: '#FFFFFF',
     fontSize: 16,
     fontWeight: '600',
+  },
+  bypassButton: {
+    marginTop: 16,
+    paddingVertical: 10,
+    alignItems: 'center',
+  },
+  bypassButtonText: {
+    fontSize: 14,
+    fontWeight: '500',
+    textDecorationLine: 'underline',
   },
 });
